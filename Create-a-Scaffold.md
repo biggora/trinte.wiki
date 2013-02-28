@@ -25,10 +25,18 @@ How to create Scaffold via [CLI](http://en.wikipedia.org/wiki/Command-line_inter
 
       // create User model and etc. with fields: name, email, password, active
       $ trinte script generate-all User name email password active:boolean
+      or the same
+      $ trinte g crud User name email password active:boolean
 
  - See all valid field types [here](#field-types).
 
+<a name="namespace-scaffold"></a>
+### Create a Scaffold with namespace
 
+      // create User model and etc. with fields: name, email, password, active
+      $ trinte script generate-all admin#User name email password active:boolean
+      or the same
+      $ trinte g crud admin#User name email password active:boolean
 
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

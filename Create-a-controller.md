@@ -10,6 +10,7 @@
 
 Generated files, path like that:
     .
+    |
     `-- app
         `-- controllers
             `-- PostController.js
@@ -21,6 +22,7 @@ Generated files, path like that:
 
 Generated files with namespace, path like that:
     .
+    |
     `-- app
         `-- controllers
             `-- admin

@@ -15,7 +15,7 @@ Generated files, path like that:
     `-- app
         `-- controllers
             `-- PostController.js
-
+ ``
 ### Create a controller with namespace and actions
     $ trinte script create-controller admin#Post index create edit delete
     or the same
@@ -28,4 +28,3 @@ Generated files with namespace, path like that:
         `-- controllers
             `-- admin
                 `-- PostController.js
-

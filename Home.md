@@ -1,4 +1,4 @@
-## Welcome to the trinte wiki!
+Welcome to the TrinteJS Javascript MVC WIKI!
 
 ## Table of contents
 * [Get started!](#)

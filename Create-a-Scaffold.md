@@ -4,14 +4,29 @@ How to create Scaffold via [CLI](http://en.wikipedia.org/wiki/Command-line_inter
 
 ## Table of contents
 * [Command format](#command-format)
-* [Create a Scaffold](#empty-controller)
-* [Create a Scaffold with namespace](#namespace-controller)
+* [Create a Scaffold](#empty-scaffold)
+* [Create a Scaffold with fields](#fields-scaffold)
+* [Create a Scaffold with namespace](#namespace-scaffold)
 
 <a name="command-format"></a>
 ### Command format
       format: trinte script create-all [scaffold name] [field(s)]
 
+<a name="empty-scaffold"></a>
+### Create a Scaffold
 
+      // Creates all (model, views, controller, tests)
+      $ trinte script generate-all User
+      or the same
+      $ trinte g crud User
+
+<a name="fields-scaffold"></a>
+### Create a Scaffold with fields
+
+      // create User model and etc. with fields: name, email, password, active
+      $ trinte script generate-all User name email password active:boolean
+
+ - See all valid field types [here](#field-types).
 
 
 

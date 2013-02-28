@@ -30,6 +30,24 @@ How to create Scaffold via [CLI](http://en.wikipedia.org/wiki/Command-line_inter
 
  - See all valid field types [here](#field-types).
 
+Generated files, path like that:
+```
+    .
+    |
+    `-- app
+        |-- models
+        |   `-- Post.js
+        `-- controllers
+        |   `-- PostController.js
+        `-- views
+            `-- posts
+                |-- _form.ejs
+                |-- edit.ejs
+                |-- new.ejs
+                |-- index.ejs
+                `-- show.js
+```
+
 <a name="namespace-scaffold"></a>
 ### Create a Scaffold with namespace
 
@@ -38,5 +56,23 @@ How to create Scaffold via [CLI](http://en.wikipedia.org/wiki/Command-line_inter
       or the same
       $ trinte g crud admin#User name email password active:boolean
 
+Generated files, path like that:
+```
+    .
+    |
+    `-- app
+        |-- models
+        |   `-- Post.js
+        `-- admin
+            |-- controllers
+            |   `-- PostController.js
+            `-- views
+                `-- posts
+                    |-- _form.ejs
+                    |-- edit.ejs
+                    |-- new.ejs
+                    |-- index.ejs
+                    `-- show.js
+```
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

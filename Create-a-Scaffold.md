@@ -53,6 +53,16 @@ Add routes in /config/routes.js
     map.resources('posts');
 ```
 
+will provide the following routes:
+    method  | path                  | controller#action
+    GET      /posts                   posts#index
+    POST     /posts                   posts#create
+    GET      /posts/new               posts#new
+    GET      /posts/:id/edit          posts#edit
+    DELETE   /posts/:id               posts#destroy
+    PUT      /posts/:id               posts#update
+    GET      /posts/:id               posts#show
+
 <a name="namespace-scaffold"></a>
 ### Create a Scaffold with namespace
 
@@ -86,4 +96,15 @@ Add routes in /config/routes.js
         admin.resources("posts");
     });
 ```
+
+will provide the following routes:
+    method  | path                        | controller#action
+    GET      /admin/posts                   posts#index
+    POST     /admin/posts                   posts#create
+    GET      /admin/posts/new               posts#new
+    GET      /admin/posts/:id/edit          posts#edit
+    DELETE   /admin/posts/:id               posts#destroy
+    PUT      /admin/posts/:id               posts#update
+    GET      /admin/posts/:id               posts#show
+
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

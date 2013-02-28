@@ -48,6 +48,11 @@ Generated files, path like that:
                 `-- show.js
 ```
 
+Routing
+```js
+    map.resources('posts');
+```
+
 <a name="namespace-scaffold"></a>
 ### Create a Scaffold with namespace
 
@@ -75,4 +80,10 @@ Generated files, path like that:
                     `-- show.js
 ```
 
+Routing
+```js
+    map.namespace('admin', function(admin){
+        admin.resources("posts");
+    });
+```
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

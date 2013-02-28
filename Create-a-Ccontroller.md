@@ -49,3 +49,4 @@ Generated files with namespace, path like that:
                 |-- PostController.js
                 `-- ...
 ```
+**[Back to Documentation](https://github.com/biggora/trinte/wiki)**

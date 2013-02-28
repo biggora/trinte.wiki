@@ -36,11 +36,11 @@ Generated files, path like that:
     |
     `-- app
         |-- models
-        |   `-- Post.js
+        |   `-- User.js
         `-- controllers
-        |   `-- PostController.js
+        |   `-- UserController.js
         `-- views
-            `-- posts
+            `-- users
                 |-- _form.ejs
                 |-- edit.ejs
                 |-- new.ejs
@@ -50,28 +50,28 @@ Generated files, path like that:
 
 Add routes in /config/routes.js
 ```js
-    map.resources('posts');
+    map.resources('users');
 ```
 
 will provide the following routes:
 ```
     method  | path                  | controller#action
-    GET      /posts                   posts#index
-    POST     /posts                   posts#create
-    GET      /posts/new               posts#new
-    GET      /posts/:id/edit          posts#edit
-    DELETE   /posts/:id               posts#destroy
-    PUT      /posts/:id               posts#update
-    GET      /posts/:id               posts#show
+    GET      /users                   users#index
+    POST     /users                   users#create
+    GET      /users/new               users#new
+    GET      /users/:id/edit          users#edit
+    DELETE   /users/:id               users#destroy
+    PUT      /users/:id               users#update
+    GET      /users/:id               users#show
 ```
 
 <a name="namespace-scaffold"></a>
 ### Create a Scaffold with namespace
 
-      // create User model and etc. with fields: name, email, password, active
-      $ trinte script generate-all admin#User name email password active:boolean
+      // create Post model and etc. with fields: title, message, active
+      $ trinte script generate-all admin#Post title message active:boolean
       or the same
-      $ trinte g crud admin#User name email password active:boolean
+      $ trinte g crud admin#Post title message active:boolean
 
 Generated files, path like that:
 ```

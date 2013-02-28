@@ -1,3 +1,5 @@
+**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+
 How to create Model via [CLI](http://en.wikipedia.org/wiki/Command-line_interface) [TrinteJS MVC](http://www.trintejs.com/)
 
 ## Table of contents
@@ -34,3 +36,4 @@ Generated files, path like that:
             |-- Post.js
             `-- ...
 ```
+**[Back to Documentation](https://github.com/biggora/trinte/wiki)**

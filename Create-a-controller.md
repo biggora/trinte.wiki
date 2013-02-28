@@ -1,8 +1,15 @@
+## Table of contents
+* [empty-controller](#empty-controller)
+* [Create a controller with actions](#actions-controller)
+* [Create a controller with namespace](#namespace-controller)
+
+<a name="empty-controller"></a>
 ### Create a empty controller
     $ trinte script create-controller Post
     or the same
     $ trinte g controller Post
 
+<a name="actions-controller"></a>
 ### Create a controller with actions
     $ trinte script create-controller Post index create edit delete
     or the same
@@ -17,6 +24,7 @@ Generated files, path like that:
             |-- PostController.js
             `-- ...
 ```
+<a name="namespace-controller"></a>
 ### Create a controller with namespace and actions
     $ trinte script create-controller admin#Post index create edit delete
     or the same

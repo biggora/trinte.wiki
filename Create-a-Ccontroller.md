@@ -1,21 +1,21 @@
-How to create controller via [CLI](http://en.wikipedia.org/wiki/Command-line_interface) [TrinteJS MVC](http://www.trintejs.com/)
+How to create Controller via [CLI](http://en.wikipedia.org/wiki/Command-line_interface) [TrinteJS MVC](http://www.trintejs.com/)
 
 ## Table of contents
-* [Create a controller](#empty-controller)
-* [Create a controller with actions](#actions-controller)
-* [Create a controller with namespace](#namespace-controller)
+* [Create a Controller](#empty-controller)
+* [Create a Controller with actions](#actions-controller)
+* [Create a Controller with namespace](#namespace-controller)
 
 <a name="empty-controller"></a>
-### Create a empty controller
+### Create a empty Controller
     $ trinte script create-controller Post
     or the same
     $ trinte g controller Post
 
 <a name="actions-controller"></a>
-### Create a controller with actions
-    $ trinte script create-controller Post index create edit delete
+### Create a Controller with actions
+    $ trinte script create-controller User index create edit delete
     or the same
-    $ trinte g controller Post index create edit delete
+    $ trinte g controller User index create edit delete
 
 Generated files, path like that:
 ```
@@ -27,7 +27,7 @@ Generated files, path like that:
             `-- ...
 ```
 <a name="namespace-controller"></a>
-### Create a controller with namespace and actions
+### Create a Controller with namespace and actions
     $ trinte script create-controller admin#Post index create edit delete
     or the same
     $ trinte g controller admin#Post index create edit delete

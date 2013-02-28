@@ -5,7 +5,7 @@ Welcome to the TrinteJS Javascript MVC WIKI!
 * [Usage overview](#)
   * [Command format](#)
   * [Create and initialize app](#)
-  * [Creates a scaffold](https://github.com/biggora/trinte/wiki/Create-a-Scaffold)
+  * [Creates a Scaffold](https://github.com/biggora/trinte/wiki/Create-a-Scaffold)
   * [Creates a Model](https://github.com/biggora/trinte/wiki/Create-a-Model)
   * [Creates a Controller](https://github.com/biggora/trinte/wiki/Create-a-controller)
   * [Creates a View](https://github.com/biggora/trinte/wiki/Create-a-View)

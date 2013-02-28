@@ -1,3 +1,5 @@
+How to create controller via [CLI](http://en.wikipedia.org/wiki/Command-line_interface) [TrinteJS MVC](http://www.trintejs.com/)
+
 ## Table of contents
 * [empty-controller](#empty-controller)
 * [Create a controller with actions](#actions-controller)

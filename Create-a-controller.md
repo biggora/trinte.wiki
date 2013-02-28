@@ -9,6 +9,7 @@
     $ trinte g controller Post index create edit delete
 
 Generated files, path like that:
+ ``   
     .
     |
     `-- app

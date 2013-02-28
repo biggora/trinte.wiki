@@ -54,6 +54,7 @@ Add routes in /config/routes.js
 ```
 
 will provide the following routes:
+```
     method  | path                  | controller#action
     GET      /posts                   posts#index
     POST     /posts                   posts#create
@@ -62,6 +63,7 @@ will provide the following routes:
     DELETE   /posts/:id               posts#destroy
     PUT      /posts/:id               posts#update
     GET      /posts/:id               posts#show
+```
 
 <a name="namespace-scaffold"></a>
 ### Create a Scaffold with namespace
@@ -98,6 +100,7 @@ Add routes in /config/routes.js
 ```
 
 will provide the following routes:
+```
     method  | path                        | controller#action
     GET      /admin/posts                   posts#index
     POST     /admin/posts                   posts#create
@@ -106,5 +109,5 @@ will provide the following routes:
     DELETE   /admin/posts/:id               posts#destroy
     PUT      /admin/posts/:id               posts#update
     GET      /admin/posts/:id               posts#show
-
+```
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

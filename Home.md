@@ -1,1 +1,24 @@
-Welcome to the trinte wiki!
+## Welcome to the trinte wiki!
+
+## Table of contents
+* [Get started!](#)
+* [Usage overview](#)
+  * [Command format](#)
+  * [Create and initialize app](#)
+  * [Creates a scaffold](#)
+  * [Creates a scaffold with Namespace](#)
+  * [Creates a Model](#)
+  * [Creates a Controller](https://github.com/biggora/trinte/wiki/Create-a-controller)
+  * [Creates a View](#view)
+  * [Field types](#field-types)
+  * [Runs server](#runs-server)
+* [Created application](#directory-structure)
+  * [Application configuration](#app-config)
+  * [Directory structure](#directory-structure)
+  * [Routing and params](#routing)
+  * [Used Middleware](#middleware)
+* [Recommend extensions](#recommend)
+* [Credits](#credits)
+* [Peoject Author](#author)
+* [Copyright & License](#license)
+* [Resources](#resources)

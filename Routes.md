@@ -3,13 +3,13 @@
 
 #### Features
 
-- resourceful routes
+- [resourceful routes](#singleton)
 - generic routes
 - url helpers
 - namespaces
 - custom helper names / paths for resources
-- named parameters in url helpers
-- route with middleware
+- [named parameters in url helpers](#named-routing)
+- [route with middleware](#middleware)
 
 <a name="named-routing"></a>
 #### Named route params
@@ -58,7 +58,7 @@ Will generate the following routes:
     PUT     /users/:user_id/post/:id        posts#update       pathTo.update_users_post(user_id, id)
     DELETE  /users/:user_id/posts           posts#destroyall   pathTo.destroy_users_posts(user_id)
 
-<a name="singleton"></a>
+<a name="middleware"></a>
 #### Route with Middleware
 
 Example:

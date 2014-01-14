@@ -61,7 +61,7 @@ Will generate the following routes:
 <a name="custom-helper"></a>
 #### custom helper names / paths for resources
 ```js
-
+   //
 ```
 
 <a name="middleware"></a>

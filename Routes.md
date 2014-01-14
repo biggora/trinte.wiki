@@ -1,0 +1,56 @@
+### Routes
+`/config/routes.js`
+
+#### Features
+
+- resourceful routes
+- generic routes
+- url helpers
+- namespaces
+- custom helper names / paths for resources
+- named parameters in url helpers
+
+#### Named route params
+
+Example:
+
+    map.get('/test/:param1/:param2', 'controller#action');
+    map.pathTo.test({param1: 'foo', param2: 'bar'}); // '/test/foo/bar'
+
+#### Singleton resources
+
+Example:
+
+    map.resource('post');
+
+Will generate the following routes:
+
+    method    route            controller#action   helper method
+    --------------------------------------------------------------------------
+    GET       /posts           posts#index         pathTo.posts()
+    GET       /post/:id        posts#show          pathTo.show_post(id)
+    POST      /post            posts#create        pathTo.create_posts()
+    GET       /post/new        posts#new           pathTo.new_post()
+    GET       /post/edit/:id   posts#edit          pathTo.edit_post(id)
+    DELETE    /post/:id        posts#destroy       pathTo.destroy_post(id)
+    PUT       /post/:id        posts#update        pathTo.update_post(id)
+    DELETE    /posts           posts#destroyall    pathTo.destroy_posts()
+
+Singleton resources can also have nested resources. For example:
+
+    map.resource('users', function(users) {
+      users.resources('posts');
+    });
+
+Will generate the following routes:
+
+    method   route                         controller#action   helper method
+    --------------------------------------------------------------------------
+    GET     /users/:user_id/posts           posts#index        pathTo.users_posts(user_id)
+    GET     /users/:user_id/post/:id        posts#show         pathTo.show_users_post(user_id, id)
+    POST    /users/:user_id/post            posts#create       pathTo.create_users_posts(user_id)
+    GET     /users/:user_id/post/new        posts#new          pathTo.new_users_post(user_id)
+    GET     /users/:user_id/post/edit/:id   posts#edit         pathTo.edit_users_post(user_id, id)
+    DELETE  /users/:user_id/post/:id        posts#destroy      pathTo.destroy_users_post(user_id, id)
+    PUT     /users/:user_id/post/:id        posts#update       pathTo.update_users_post(user_id, id)
+    DELETE  /users/:user_id/posts           posts#destroyall   pathTo.destroy_users_posts(user_id)

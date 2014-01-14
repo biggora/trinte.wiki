@@ -60,7 +60,7 @@ Will generate the following routes:
 
 <a name="namespaces"></a>
 #### Namespaces
-
+Example:
 ```js
     map.namespace('admin', function(admin) {
       admin.resources('users');
@@ -81,7 +81,7 @@ Will generate the following routes:
 
 <a name="custom-helper"></a>
 #### Custom helper names / paths for resources
-
+Example:
 ```js
    //
 ```

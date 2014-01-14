@@ -10,19 +10,21 @@
 - custom helper names / paths for resources
 - named parameters in url helpers
 
+<a name="named-routing"></a>
 #### Named route params
 
 Example:
-
+```js
     map.get('/test/:param1/:param2', 'controller#action');
     map.pathTo.test({param1: 'foo', param2: 'bar'}); // '/test/foo/bar'
-
+```
+<a name="singleton"></a>
 #### Singleton resources
 
 Example:
-
+```js
     map.resource('post');
-
+```
 Will generate the following routes:
 
     method    route            controller#action   helper method
@@ -37,11 +39,11 @@ Will generate the following routes:
     DELETE    /posts           posts#destroyall    pathTo.destroy_posts()
 
 Singleton resources can also have nested resources. For example:
-
+```js
     map.resource('users', function(users) {
       users.resources('posts');
     });
-
+```
 Will generate the following routes:
 
     method   route                         controller#action   helper method

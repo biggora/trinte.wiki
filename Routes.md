@@ -6,7 +6,7 @@
 - [resourceful routes](#singleton)
 - generic routes
 - url helpers
-- namespaces
+- [namespaces](#namespaces)
 - [custom helper names / paths for resources](#custom-helper)
 - [named parameters in url helpers](#named-routing)
 - [route with middleware](#middleware)
@@ -58,8 +58,18 @@ Will generate the following routes:
     PUT     /users/:user_id/post/:id        posts#update       pathTo.update_users_post(user_id, id)
     DELETE  /users/:user_id/posts           posts#destroyall   pathTo.destroy_users_posts(user_id)
 
+<a name="namespaces"></a>
+#### Namespaces
+
+```js
+    map.namespace('admin', function(admin) {
+      admin.resources('users');
+    });
+```
+
 <a name="custom-helper"></a>
 #### custom helper names / paths for resources
+
 ```js
    //
 ```

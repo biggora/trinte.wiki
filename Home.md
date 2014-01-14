@@ -14,7 +14,7 @@ Welcome to the TrinteJS Javascript MVC WIKI!
 * [Created application](#directory-structure)
   * [Application configuration](#app-config)
   * [Directory structure](#directory-structure)
-  * [Routing and params](#routing)
+  * [Routing and params](https://github.com/biggora/trinte/wiki/Routes#routing)
   * [Used Middleware](#middleware)
 * [Recommend extensions](#recommend)
 * [Credits](#credits)

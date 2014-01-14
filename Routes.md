@@ -66,9 +66,21 @@ Will generate the following routes:
       admin.resources('users');
     });
 ```
+Will generate the following routes:
+
+    method    route                  controller#action         helper method
+    --------------------------------------------------------------------------
+    GET       /admin/posts           admin/posts#index         pathTo.admin_posts()
+    GET       /admin/post/:id        admin/posts#show          pathTo.show_admin_post(id)
+    POST      /admin/post            admin/posts#create        pathTo.create_admin_posts()
+    GET       /admin/post/new        admin/posts#new           pathTo.new_admin_post()
+    GET       /admin/post/edit/:id   admin/posts#edit          pathTo.edit_admin_post(id)
+    DELETE    /admin/post/:id        admin/posts#destroy       pathTo.destroy_admin_post(id)
+    PUT       /admin/post/:id        admin/posts#update        pathTo.update_admin_post(id)
+    DELETE    /admin/posts           admin/posts#destroyall    pathTo.destroy_admin_posts()
 
 <a name="custom-helper"></a>
-#### custom helper names / paths for resources
+#### Custom helper names / paths for resources
 
 ```js
    //

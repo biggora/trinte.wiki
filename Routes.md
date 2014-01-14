@@ -9,6 +9,7 @@
 - namespaces
 - custom helper names / paths for resources
 - named parameters in url helpers
+- route with middleware
 
 <a name="named-routing"></a>
 #### Named route params
@@ -56,3 +57,24 @@ Will generate the following routes:
     DELETE  /users/:user_id/post/:id        posts#destroy      pathTo.destroy_users_post(user_id, id)
     PUT     /users/:user_id/post/:id        posts#update       pathTo.update_users_post(user_id, id)
     DELETE  /users/:user_id/posts           posts#destroyall   pathTo.destroy_users_posts(user_id)
+
+<a name="singleton"></a>
+#### Route with Middleware
+
+Example:
+```js
+    // named route
+    map.get('/test/:param1/:param2', 'controller#action', [auth.isLoggedIn( '/login')]);
+
+    // singleton resources
+    map.resource('post', {
+        middleware: [auth.isLoggedIn( '/login')]
+    });
+
+    // namespaces
+    map.resource('users', {
+        middleware: [auth.isLoggedIn( '/login')]
+    }, function(users) {
+      users.resources('posts');
+    });
+```

@@ -2,7 +2,7 @@
 
 How to create View(s) via [CLI](http://en.wikipedia.org/wiki/Command-line_interface) [TrinteJS MVC](http://www.trintejs.com/)
 
-## Table of contents
+### Table of contents
 * [Command format](#command-format)
 * [Create a View](#empty-view)
 * [Create a View with namespace](#namespace-view)

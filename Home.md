@@ -13,6 +13,7 @@ Welcome to the TrinteJS Javascript MVC WIKI!
   * [Runs server](https://github.com/biggora/trinte/wiki/Runs-Server)
 * [Created application](https://github.com/biggora/trinte/wiki/Created-Application)
   * [Application configuration](https://github.com/biggora/trinte/wiki/Application-configuration)
+  * [Database configuration](https://github.com/biggora/trinte/wiki/Application-configuration#database-configuration)
   * [Directory structure](https://github.com/biggora/trinte/wiki/Directory-Structure)
   * [Routing and params](https://github.com/biggora/trinte/wiki/Routes)
   * [Middleware](https://github.com/biggora/trinte/wiki/Middleware)

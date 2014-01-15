@@ -1,6 +1,6 @@
 **[Back to Home](https://github.com/biggora/trinte/wiki)**
 
-`/config/middleware.js`
+setup in project `/config/middleware.js`
 
 
 ```js

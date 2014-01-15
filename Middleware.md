@@ -9,6 +9,7 @@ var useragent = require('express-useragent');
 
 module.exports = function(app, express) {
     app.configure(function() {
+        // Cross-site request forgery middleware
         app.use(express.csrf());
         app.use(function(req, res, next) {
             if (typeof req.csrfToken === "function" && req.session) {
@@ -18,7 +19,9 @@ module.exports = function(app, express) {
                 next();
             }
         });
+        // Exposing user-agent middleware
         app.use(useragent.express());
+        // Add custom middleware here ...
     });
 };
 ```

@@ -1,7 +1,7 @@
-**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+**[Back to Home](https://github.com/biggora/trinte/wiki)**
 
 ### Routes
-`/config/routes.js`
+Local middleware setup in `/config/routes.js`
 
 #### Features
 
@@ -118,4 +118,4 @@ Example:
     });
 ```
 
-**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+**[Back to Home](https://github.com/biggora/trinte/wiki)**

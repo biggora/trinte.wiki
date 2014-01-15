@@ -1,5 +1,7 @@
 **[Back to Home](https://github.com/biggora/trinte/wiki)**
 
+### App Configuration
+
 `/config/configuration.js`
 
 ```js
@@ -16,5 +18,20 @@ module.exports = {
     } ...
 ```
 
+### Database configuration
+
+`/config/database.js`
+
+```js
+module.exports = {
+    db: {
+        driver     : "mongoose",
+        host       : "localhost",
+        port       : "27017",
+        username   : "",
+        password   : "",
+        database   : "trinte-dev"
+    } ...
+```
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

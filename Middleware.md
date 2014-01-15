@@ -1,5 +1,5 @@
 **[Back to Home](https://github.com/biggora/trinte/wiki)**
-**[Middleware for route](https://github.com/biggora/trinte/wiki/Routes#wiki-middleware)
+**[Middleware for route](https://github.com/biggora/trinte/wiki/Routes#wiki-middleware)**
 
 Global middleware setup in project `/config/middleware.js`
 
@@ -28,5 +28,5 @@ module.exports = function(app, express) {
 };
 ```
 
-**[Middleware for route](https://github.com/biggora/trinte/wiki/Routes#wiki-middleware)
+**[Middleware for route](https://github.com/biggora/trinte/wiki/Routes#wiki-middleware)**
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

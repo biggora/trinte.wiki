@@ -20,4 +20,4 @@ Welcome to the TrinteJS Javascript MVC WIKI!
 * [Credits](#credits)
 * [Peoject Author](#author)
 * [Copyright & License](#license)
-* [Resources](#resources)
+* [Resources](Resources)

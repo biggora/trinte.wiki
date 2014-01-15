@@ -1,3 +1,5 @@
+**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+
 ### Routes
 `/config/routes.js`
 
@@ -106,3 +108,5 @@ Example:
       users.resources('posts');
     });
 ```
+
+**[Back to Documentation](https://github.com/biggora/trinte/wiki)**

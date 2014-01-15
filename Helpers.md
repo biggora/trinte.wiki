@@ -4,9 +4,50 @@
 
 file location in project `/app/helpers/ApplicationHelper.js`
 
+#### Define variables or any Custom Methods
+
+```javascript
+module.exports = {
+    getClientIp: function(req) {
+        var ipAddress;
+        // The request may be forwarded from local web server.
+        var forwardedIpsStr = req.header( 'x-forwarded-for' );
+        if( forwardedIpsStr ) {
+            // 'x-forwarded-for' header may return multiple IP addresses in
+            // the format: "client IP, proxy 1 IP, proxy 2 IP" so take the
+            // the first one
+            var forwardedIps = forwardedIpsStr.split( ',' );
+            ipAddress = forwardedIps[0];
+        }
+        if( !ipAddress ) {
+            // If request was not forwarded
+            ipAddress = req.connection.remoteAddress;
+        }
+        return ipAddress;
+    }
+...
+};
+```
 ### Views Helper
 
 file location in project `/app/helpers/ViewsHelper.js`
+
+#### Define variables or any Custom Methods
+
+```javascript
+module.exports = {
+    normalizeDate: function(date) {
+        if( typeof date === 'number' ) {
+            return new Date( date ).toISOString();
+        } else if( date.getTime ) {
+            return date.toISOString();
+        } else {
+            return new Date().toISOString();
+        }
+    }
+...
+};
+```
 
 ### Models Helper
 

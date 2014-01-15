@@ -94,16 +94,25 @@ Example:
 Example:
 ```js
     // named route
-    map.get('/test/:param1/:param2', 'controller#action', [auth.isLoggedIn( '/login')]);
+    map.get('/test/:param1/:param2', 'controller#action', [middleware1, middleware2, ...]);
 
     // singleton resources
     map.resource('post', {
-        middleware: [auth.isLoggedIn( '/login')]
+        middleware: [middleware1, middleware2, ...]
+    });
+
+    // nested resources
+    map.resource('users', {
+        middleware: [middleware1, middleware2, ...]
+    }, function(users) {
+       users.resources('posts', {
+          middleware: [middleware3, middleware4, ...]
+       });
     });
 
     // namespaces
     map.resource('users', {
-        middleware: [auth.isLoggedIn( '/login')]
+        middleware: [middleware1, middleware2, ...]
     }, function(users) {
       users.resources('posts');
     });

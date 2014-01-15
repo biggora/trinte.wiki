@@ -2,11 +2,15 @@
 
 ### Application Helper
 
+file location in project `/app/helpers/ApplicationHelper.js`
 
 ### Views Helper
 
+file location in project `/app/helpers/ViewsHelper.js`
 
 ### Models Helper
+
+file location in project `/app/helpers/ModelsHelper.js`
 
 #### Setup Validations
 ```javascript
@@ -49,9 +53,47 @@ user.save(function (err) {
 
 #### Define any Custom Method
 
+```javascript
+User.prototype.getNameAndAge = function () {
+    return this.name + ', ' + this.age;
+};
+```
+
 #### Define scope
+
+```javascript
+Post.scope('active', { published : true });
+
+Post.active(function(err, posts){
+    // your code here
+});
+
+```
 
 #### Middleware (Hooks)
 
+Models The following callbacks supported:
+
+    - afterInitialize
+    - beforeCreate
+    - afterCreate
+    - beforeSave
+    - afterSave
+    - beforeUpdate
+    - afterUpdate
+    - beforeDestroy
+    - afterDestroy
+    - beforeValidation
+    - afterValidation
+
+
+```javascript
+User.afterUpdate = function (next) {
+    this.updated_ts = new Date();
+    this.save();
+    // Pass control to the next
+    next();
+};
+```
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

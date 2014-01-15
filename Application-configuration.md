@@ -1,6 +1,6 @@
 **[Back to Home](https://github.com/biggora/trinte/wiki)**
 
-### App Configuration
+### Application configuration
 
 `/config/configuration.js`
 

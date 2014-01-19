@@ -36,16 +36,16 @@ Example:
 ```
 Will generate the following routes:
 
-    method    route            controller#action   helper method
+    method    route             controller#action   helper method
     --------------------------------------------------------------------------
-    GET       /posts           posts#index         pathTo.posts()
-    GET       /post/:id        posts#show          pathTo.show_post(id)
-    POST      /post            posts#create        pathTo.create_posts()
-    GET       /post/new        posts#new           pathTo.new_post()
-    GET       /post/edit/:id   posts#edit          pathTo.edit_post(id)
-    DELETE    /post/:id        posts#destroy       pathTo.destroy_post(id)
-    PUT       /post/:id        posts#update        pathTo.update_post(id)
-    DELETE    /posts           posts#destroyall    pathTo.destroy_posts()
+    GET       /posts            posts#index         pathTo.posts()
+    GET       /posts/:id        posts#show          pathTo.show_post(id)
+    POST      /posts            posts#create        pathTo.create_posts()
+    GET       /posts/new        posts#new           pathTo.new_post()
+    GET       /posts/edit/:id   posts#edit          pathTo.edit_post(id)
+    DELETE    /posts/:id        posts#destroy       pathTo.destroy_post(id)
+    PUT       /posts/:id        posts#update        pathTo.update_post(id)
+    DELETE    /posts            posts#destroyall    pathTo.destroy_posts()
 
 Singleton resources can also have nested resources. For example:
 ```js
@@ -55,16 +55,16 @@ Singleton resources can also have nested resources. For example:
 ```
 Will generate the following routes:
 
-    method   route                         controller#action   helper method
+    method   route                           controller#action   helper method
     --------------------------------------------------------------------------
-    GET     /users/:user_id/posts           posts#index        pathTo.users_posts(user_id)
-    GET     /users/:user_id/post/:id        posts#show         pathTo.show_users_post(user_id, id)
-    POST    /users/:user_id/post            posts#create       pathTo.create_users_posts(user_id)
-    GET     /users/:user_id/post/new        posts#new          pathTo.new_users_post(user_id)
-    GET     /users/:user_id/post/edit/:id   posts#edit         pathTo.edit_users_post(user_id, id)
-    DELETE  /users/:user_id/post/:id        posts#destroy      pathTo.destroy_users_post(user_id, id)
-    PUT     /users/:user_id/post/:id        posts#update       pathTo.update_users_post(user_id, id)
-    DELETE  /users/:user_id/posts           posts#destroyall   pathTo.destroy_users_posts(user_id)
+    GET     /users/:user_id/posts            posts#index         pathTo.users_posts(user_id)
+    GET     /users/:user_id/posts/:id        posts#show          pathTo.show_users_post(user_id, id)
+    POST    /users/:user_id/posts            posts#create        pathTo.create_users_posts(user_id)
+    GET     /users/:user_id/posts/new        posts#new           pathTo.new_users_post(user_id)
+    GET     /users/:user_id/posts/edit/:id   posts#edit          pathTo.edit_users_post(user_id, id)
+    DELETE  /users/:user_id/posts/:id        posts#destroy       pathTo.destroy_users_post(user_id, id)
+    PUT     /users/:user_id/posts/:id        posts#update        pathTo.update_users_post(user_id, id)
+    DELETE  /users/:user_id/posts            posts#destroyall    pathTo.destroy_users_posts(user_id)
 
 <a name="namespaces"></a>
 #### Namespaces
@@ -76,16 +76,16 @@ Example:
 ```
 Will generate the following routes:
 
-    method    route                  controller#action         helper method
+    method    route                   controller#action         helper method
     --------------------------------------------------------------------------
-    GET       /admin/posts           admin/posts#index         pathTo.admin_posts()
-    GET       /admin/post/:id        admin/posts#show          pathTo.show_admin_post(id)
-    POST      /admin/post            admin/posts#create        pathTo.create_admin_posts()
-    GET       /admin/post/new        admin/posts#new           pathTo.new_admin_post()
-    GET       /admin/post/edit/:id   admin/posts#edit          pathTo.edit_admin_post(id)
-    DELETE    /admin/post/:id        admin/posts#destroy       pathTo.destroy_admin_post(id)
-    PUT       /admin/post/:id        admin/posts#update        pathTo.update_admin_post(id)
-    DELETE    /admin/posts           admin/posts#destroyall    pathTo.destroy_admin_posts()
+    GET       /admin/posts            admin/posts#index         pathTo.admin_posts()
+    GET       /admin/posts/:id        admin/posts#show          pathTo.show_admin_post(id)
+    POST      /admin/posts            admin/posts#create        pathTo.create_admin_posts()
+    GET       /admin/posts/new        admin/posts#new           pathTo.new_admin_post()
+    GET       /admin/posts/edit/:id   admin/posts#edit          pathTo.edit_admin_post(id)
+    DELETE    /admin/posts/:id        admin/posts#destroy       pathTo.destroy_admin_post(id)
+    PUT       /admin/posts/:id        admin/posts#update        pathTo.update_admin_post(id)
+    DELETE    /admin/posts            admin/posts#destroyall    pathTo.destroy_admin_posts()
 
 <a name="custom-helper"></a>
 #### Custom helper names / paths for resources

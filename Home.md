@@ -12,7 +12,7 @@ Welcome to the TrinteJS Javascript MVC WIKI!
   * [Creates a Rest](https://github.com/biggora/trinte/wiki/Create-a-Rest)
   * [Field types](https://github.com/biggora/trinte/wiki/Create-a-Model#field-types)
   * [Runs server](https://github.com/biggora/trinte/wiki/Runs-Server)
-* [Created application](https://github.com/biggora/trinte/wiki/Created-Application)
+* [Created application](https://github.com/biggora/trinte/wiki/Application-configuration)
   * [Application configuration](https://github.com/biggora/trinte/wiki/Application-configuration)
   * [Database configuration](https://github.com/biggora/trinte/wiki/Application-configuration#database-configuration)
   * [Directory structure](https://github.com/biggora/trinte/wiki/Directory-Structure)

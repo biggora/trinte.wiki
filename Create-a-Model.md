@@ -34,8 +34,8 @@ Generated files, path like that:
             `-- ...
 ```
 
-<a name="command-format"></a>
-### Created a Model example
+<a name="model-example"></a>
+### Created Model example
 
 ```js
 /**

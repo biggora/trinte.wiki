@@ -47,4 +47,23 @@ Will be the following changes:
 - Add file `/config/authorization/local.js` [example](https://gist.github.com/biggora/8509314)
 - Rewrite file `/config/routes.js` 
 
+```js
+var Auth = require('./authorization/local'); 
+
+module.exports = function routes(map) { 
+   ...
+    // default login page
+    map.all( "/login", "apps#login" );
+    // default logout route
+    map.all( "/logout", Auth.logOut( '/' ) );
+
+    // add middleware 
+    map.resources( "posts", {
+        middleware: [Auth.isLoggedIn( '/login')]
+    } );
+   ...
+});
+```
+
+
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

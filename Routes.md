@@ -115,14 +115,14 @@ This will create the following routes:
 
     method    route                          controller#action         helper method
     ---------------------------------------------------------------------------------
-    GET       /articles                      posts#index               pathTo.articles()
-    GET       /articles/:id                  posts#show                pathTo.show_article(post)
-    POST      /articles                      posts#create              pathTo.create_articles()
-    GET       /articles/new                  posts#new                 pathTo.new_article()
-    GET       /articles/edit/:id             posts#edit                pathTo.edit_article(post)
-    DELETE    /articles/:id                  posts#destroy             pathTo.destroy_article(post)
-    PUT       /articles/:id                  posts#update              pathTo.update_article(post)
-    DELETE    /articles                      posts#destroyall          pathTo.destroy_articles()
+    GET       /articles                      posts#index               pathTo.posts()
+    GET       /articles/:id                  posts#show                pathTo.show_post(post)
+    POST      /articles                      posts#create              pathTo.create_posts()
+    GET       /articles/new                  posts#new                 pathTo.new_post()
+    GET       /articles/edit/:id             posts#edit                pathTo.edit_post(post)
+    DELETE    /articles/:id                  posts#destroy             pathTo.destroy_post(post)
+    PUT       /articles/:id                  posts#update              pathTo.update_post(post)
+    DELETE    /articles                      posts#destroyall          pathTo.destroy_posts()
 
 
 <a name="middleware"></a>

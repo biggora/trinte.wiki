@@ -22,7 +22,7 @@
 
 On initialization directories tree generated, [like that](https://github.com/biggora/trinte/wiki/Directory-Structure)
 
-### Create Application with Theme support
+### Create Application with Theme
 Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `violet`. Default theme `violet`.
 ```      
       # add `--theme` argument
@@ -30,7 +30,7 @@ Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `viole
 ```
 See themes [here](http://www.trintejs.com/).
 
-### Create Application with Session support
+### Create Application with Session
 ```      
       # add `--sess` argument
       $ trinte -i HelloWorld --sess
@@ -39,7 +39,7 @@ Will be the following changes:
 - Add deps to `connect-caminte` module
 - Rewrite file `/config/session.js` [code here](https://gist.github.com/biggora/8508814)
 
-### Create Application with Authorization support
+### Create Application with Authorization
 
       $ trinte -i HelloWorld  --auth
 

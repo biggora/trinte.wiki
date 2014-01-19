@@ -125,14 +125,24 @@ Example:
     });
 ```
 
-#### Filter Methods
-
+#### Routes with Filter Methods
+Example `except` param:
 ```js
-    map.resources('posts',{except: ['show']});
+    map.resources('posts',{except: ['edit','destroy','destroyAll']});
 ```
-
+instead of:
+```js
+    map.get('/posts.:format?', 'posts#index');
+    map.post('/posts.:format?', 'posts#create');
+    map.get('/posts/:id.:format?', 'posts#show');
+```
+Example `only` param:
 ```js
     map.resources('posts',{only: ['index','show']});
+```
+instead of:
+```js
+    map.get('/posts/:id.:format?','posts#show');
 ```
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

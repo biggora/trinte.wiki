@@ -91,8 +91,6 @@ Will generate the following routes:
 <a name="custom-helper"></a>
 #### Custom helper names / paths for resources
 If you want to override default routes behaviour, you can use two options: as and path to specify a helper name and a path you want to have in the result.
-
-Example:
 ```js
     map.resources('posts',{as: 'articles'});
 ```
@@ -100,14 +98,32 @@ This will create the following routes:
 
     method    route                          controller#action         helper method
     ---------------------------------------------------------------------------------
-    GET       /posts                         posts#index         pathTo.articles()
-    GET       /posts/:id                     posts#show          pathTo.show_article(post)
-    POST      /posts                         posts#create        pathTo.create_articles()
-    GET       /posts/new                     posts#new           pathTo.new_article()
-    GET       /posts/edit/:id                posts#edit          pathTo.edit_article(post)
-    DELETE    /posts/:id                     posts#destroy       pathTo.destroy_article(post)
-    PUT       /posts/:id                     posts#update        pathTo.update_article(post)
-    DELETE    /posts                         posts#destroyall    pathTo.destroy_articles()
+    GET       /posts                         posts#index               pathTo.articles()
+    GET       /posts/:id                     posts#show                pathTo.show_article(post)
+    POST      /posts                         posts#create              pathTo.create_articles()
+    GET       /posts/new                     posts#new                 pathTo.new_article()
+    GET       /posts/edit/:id                posts#edit                pathTo.edit_article(post)
+    DELETE    /posts/:id                     posts#destroy             pathTo.destroy_article(post)
+    PUT       /posts/:id                     posts#update              pathTo.update_article(post)
+    DELETE    /posts                         posts#destroyall          pathTo.destroy_articles()
+
+If you want to change the base path:
+```js
+    map.resources('posts', { path: 'articles' });
+```
+This will create the following routes:
+
+    method    route                          controller#action         helper method
+    ---------------------------------------------------------------------------------
+    GET       /articles                      posts#index               pathTo.articles()
+    GET       /articles/:id                  posts#show                pathTo.show_article(post)
+    POST      /articles                      posts#create              pathTo.create_articles()
+    GET       /articles/new                  posts#new                 pathTo.new_article()
+    GET       /articles/edit/:id             posts#edit                pathTo.edit_article(post)
+    DELETE    /articles/:id                  posts#destroy             pathTo.destroy_article(post)
+    PUT       /articles/:id                  posts#update              pathTo.update_article(post)
+    DELETE    /articles                      posts#destroyall          pathTo.destroy_articles()
+
 
 <a name="middleware"></a>
 #### Route with Middleware

@@ -2,7 +2,7 @@
 
 How to create Scaffold via [CLI](http://en.wikipedia.org/wiki/Command-line_interface) [TrinteJS MVC](http://www.trintejs.com/)
 
-## Table of contents
+### Table of contents
 * [Command format](#command-format)
 * [Create a Scaffold](#empty-scaffold)
 * [Create a Scaffold with fields](#fields-scaffold)

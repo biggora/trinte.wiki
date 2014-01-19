@@ -17,7 +17,8 @@
       # running server
       $ trinte -s                              
 ```
-   - Browse your application to [http://localhost:3000](http://localhost:3000)
+- Browse your application to [http://localhost:3000](http://localhost:3000)
+
 On initialization directories tree generated, [like that](https://github.com/biggora/trinte/wiki/Directory-Structure)
 ### Create Application with Session support
 ```      

@@ -44,7 +44,7 @@ Generated files, path like that:
                 `-- show.js
 ```
 
-Add routes in /config/routes.js
+Add routes in `/config/routes.js`
 ```js
     map.resources('users');
 ```
@@ -87,7 +87,7 @@ Generated files, path like that:
                     `-- show.js
 ```
 
-Add routes in /config/routes.js
+Add routes in `/config/routes.js`
 ```js
     map.namespace('admin', function(admin){
         admin.resources("posts");

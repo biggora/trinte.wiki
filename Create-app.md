@@ -2,9 +2,9 @@
 
 ### Table of contents
 * [Create Default Application](#create-default-application)
-* [Create Application with Theme](#create-application-with-session-support)
-* [Create Application with session](#create-application-with-session-support)
-* [Create Application with authorization](#create-application-with-authorization-support)
+* [Create Application with Theme](#create-application-with-theme)
+* [Create Application with session](#create-application-with-session)
+* [Create Application with authorization](#create-application-with-authorization)
 
 #### Create Default Application
 ```

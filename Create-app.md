@@ -2,8 +2,9 @@
 
 ### Table of contents
 * [Create Default Application](#create-default-application)
-* [Create Application with session support](#create-application-with-session-support)
-* [Create Application with authorization support](#create-application-with-authorization-support)
+* [Create Application with Theme](#create-application-with-session-support)
+* [Create Application with session](#create-application-with-session-support)
+* [Create Application with authorization](#create-application-with-authorization-support)
 
 #### Create Default Application
 ```
@@ -20,6 +21,15 @@
 - Browse your application to [http://localhost:3000](http://localhost:3000)
 
 On initialization directories tree generated, [like that](https://github.com/biggora/trinte/wiki/Directory-Structure)
+
+### Create Application with Theme support
+Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `violet`. Default theme `violet`.
+```      
+      # add `--theme` argument
+      $ trinte -i HelloWorld --theme default
+```
+See themes [here](http://www.trintejs.com/).
+
 ### Create Application with Session support
 ```      
       # add `--sess` argument

@@ -27,7 +27,7 @@ On initialization directories tree generated, [like that](https://github.com/big
 ```
 Will be the following changes:
 - Add deps to `connect-caminte` module
-- Rewrite file `/config/session.js`
+- Rewrite file `/config/session.js` [code here](https://gist.github.com/biggora/8508814)
 
 ### Create Application with Authorization support
 

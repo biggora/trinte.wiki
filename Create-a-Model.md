@@ -46,10 +46,10 @@ Generated files, path like that:
  **/
 module.exports = function(schema){
     var User = schema.define('user', {
-	         active : { type: Boolean },
-	         name : { type: String },
-	         email : { type: String },
-	         password : { type: String }
+	      active : { type: Boolean },
+	      name : { type: String },
+	      email : { type: String },
+	      password : { type: String }
     });
     return User;
 };

@@ -18,12 +18,14 @@
       $ trinte -s                              
 
    - Browse your application to [http://localhost:3000](http://localhost:3000)
-
-### Create Application with session support
-
+On initialization directories tree generated, [like that](https://github.com/biggora/trinte/wiki/Directory-Structure)
+### Create Application with Session support
+ 
       $ trinte -i HelloWorld --sess
 
-
+Will be the following changes:
+- Add deps to `connect-caminte` module
+- Rewrite file `/config/session.js`
 
 ### Create Application with Authorization support
 

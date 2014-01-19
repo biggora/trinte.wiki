@@ -33,6 +33,8 @@ Will be the following changes:
 
       $ trinte -i HelloWorld  --auth
 
-
+- Add deps to `trinte-auth`, `passport` and `passport-local` modules
+- Add file `/config/authorization/local.js` example
+- Rewrite file `/config/routes.js` 
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

@@ -173,6 +173,7 @@ Example `only` param:
 ```
 instead of:
 ```js
+    map.get('/posts.:format?','posts#index');
     map.get('/posts/:id.:format?','posts#show');
 ```
 

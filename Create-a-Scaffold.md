@@ -21,8 +21,8 @@ How to create Scaffold via [CLI](http://en.wikipedia.org/wiki/Command-line_inter
 <a name="fields-scaffold"></a>
 ### Create a Scaffold with fields
 
-      // create User model and etc. with fields: name, email, password, active
-      $ trinte -g crud User name email password active:boolean
+      // create Post model and etc. with fields: title, content, created, active
+      $ trinte -g crud Post title content created:date active:boolean
 
  - See all valid field types [here](#field-types).
 
@@ -32,11 +32,11 @@ Generated files, path like that:
     |
     `-- app
         |-- models
-        |   `-- User.js
+        |   `-- Post.js
         `-- controllers
-        |   `-- UserController.js
+        |   `-- PostsController.js
         `-- views
-            `-- users
+            `-- posts
                 |-- form.ejs
                 |-- edit.ejs
                 |-- new.ejs
@@ -46,7 +46,7 @@ Generated files, path like that:
 
 Add routes in `/config/routes.js`
 ```js
-    map.resources('users');
+    map.resources('posts');
 ```
 
 will provide the following routes:
@@ -75,10 +75,11 @@ Generated files, path like that:
     `-- app
         |-- models
         |   `-- Post.js
-        `-- admin
-            |-- controllers
-            |   `-- PostController.js
-            `-- views
+        |-- controllers
+        |   `-- admin
+        |       `-- PostsController.js
+        `-- views
+            `-- admin
                 `-- posts
                     |-- form.ejs
                     |-- edit.ejs

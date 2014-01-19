@@ -40,12 +40,12 @@ Will generate the following routes:
     method    route                          controller#action   helper method
     --------------------------------------------------------------------------
     GET       /posts                         posts#index         pathTo.posts()
-    GET       /posts/:id                     posts#show          pathTo.show_post(id)
+    GET       /posts/:id                     posts#show          pathTo.show_post(post)
     POST      /posts                         posts#create        pathTo.create_posts()
     GET       /posts/new                     posts#new           pathTo.new_post()
-    GET       /posts/edit/:id                posts#edit          pathTo.edit_post(id)
-    DELETE    /posts/:id                     posts#destroy       pathTo.destroy_post(id)
-    PUT       /posts/:id                     posts#update        pathTo.update_post(id)
+    GET       /posts/edit/:id                posts#edit          pathTo.edit_post(post)
+    DELETE    /posts/:id                     posts#destroy       pathTo.destroy_post(post)
+    PUT       /posts/:id                     posts#update        pathTo.update_post(post)
     DELETE    /posts                         posts#destroyall    pathTo.destroy_posts()
 
 Singleton resources can also have nested resources. For example:
@@ -58,14 +58,14 @@ Will generate the following routes:
 
     method   route                           controller#action   helper method
     --------------------------------------------------------------------------
-    GET     /users/:user_id/posts            posts#index         pathTo.users_posts(user_id)
-    GET     /users/:user_id/posts/:id        posts#show          pathTo.show_users_post(user_id, id)
-    POST    /users/:user_id/posts            posts#create        pathTo.create_users_posts(user_id)
-    GET     /users/:user_id/posts/new        posts#new           pathTo.new_users_post(user_id)
-    GET     /users/:user_id/posts/edit/:id   posts#edit          pathTo.edit_users_post(user_id, id)
-    DELETE  /users/:user_id/posts/:id        posts#destroy       pathTo.destroy_users_post(user_id, id)
-    PUT     /users/:user_id/posts/:id        posts#update        pathTo.update_users_post(user_id, id)
-    DELETE  /users/:user_id/posts            posts#destroyall    pathTo.destroy_users_posts(user_id)
+    GET     /users/:user_id/posts            posts#index         pathTo.users_posts(user)
+    GET     /users/:user_id/posts/:id        posts#show          pathTo.show_users_post(user, post)
+    POST    /users/:user_id/posts            posts#create        pathTo.create_users_posts(user)
+    GET     /users/:user_id/posts/new        posts#new           pathTo.new_users_post(user)
+    GET     /users/:user_id/posts/edit/:id   posts#edit          pathTo.edit_users_post(user, post)
+    DELETE  /users/:user_id/posts/:id        posts#destroy       pathTo.destroy_users_post(user, post)
+    PUT     /users/:user_id/posts/:id        posts#update        pathTo.update_users_post(user, post)
+    DELETE  /users/:user_id/posts            posts#destroyall    pathTo.destroy_users_posts(user)
 
 <a name="namespaces"></a>
 #### Namespaces
@@ -78,22 +78,36 @@ Example:
 Will generate the following routes:
 
     method    route                          controller#action         helper method
-    --------------------------------------------------------------------------
+    ---------------------------------------------------------------------------------
     GET       /admin/posts                   admin/posts#index         pathTo.admin_posts()
-    GET       /admin/posts/:id               admin/posts#show          pathTo.show_admin_post(id)
+    GET       /admin/posts/:id               admin/posts#show          pathTo.show_admin_post(post)
     POST      /admin/posts                   admin/posts#create        pathTo.create_admin_posts()
     GET       /admin/posts/new               admin/posts#new           pathTo.new_admin_post()
-    GET       /admin/posts/edit/:id          admin/posts#edit          pathTo.edit_admin_post(id)
-    DELETE    /admin/posts/:id               admin/posts#destroy       pathTo.destroy_admin_post(id)
-    PUT       /admin/posts/:id               admin/posts#update        pathTo.update_admin_post(id)
+    GET       /admin/posts/edit/:id          admin/posts#edit          pathTo.edit_admin_post(post)
+    DELETE    /admin/posts/:id               admin/posts#destroy       pathTo.destroy_admin_post(post)
+    PUT       /admin/posts/:id               admin/posts#update        pathTo.update_admin_post(post)
     DELETE    /admin/posts                   admin/posts#destroyall    pathTo.destroy_admin_posts()
 
 <a name="custom-helper"></a>
 #### Custom helper names / paths for resources
+If you want to override default routes behaviour, you can use two options: as and path to specify a helper name and a path you want to have in the result.
+
 Example:
 ```js
-   //
+    map.resources('posts',{as: 'articles'});
 ```
+This will create the following routes:
+
+    method    route                          controller#action         helper method
+    ---------------------------------------------------------------------------------
+    GET       /posts                         posts#index         pathTo.articles()
+    GET       /posts/:id                     posts#show          pathTo.show_article(post)
+    POST      /posts                         posts#create        pathTo.create_articles()
+    GET       /posts/new                     posts#new           pathTo.new_article()
+    GET       /posts/edit/:id                posts#edit          pathTo.edit_article(post)
+    DELETE    /posts/:id                     posts#destroy       pathTo.destroy_article(post)
+    PUT       /posts/:id                     posts#update        pathTo.update_article(post)
+    DELETE    /posts                         posts#destroyall    pathTo.destroy_articles()
 
 <a name="middleware"></a>
 #### Route with Middleware

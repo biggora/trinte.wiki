@@ -28,7 +28,7 @@ Generated files, path like that:
     |
     `-- app
         `-- controllers
-            |-- PostController.js
+            |-- PostsController.js
             `-- ...
 ```
 <a name="namespace-controller"></a>

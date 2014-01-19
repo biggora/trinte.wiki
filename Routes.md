@@ -133,6 +133,7 @@ Example `except` param:
 instead of:
 ```js
     map.get('/posts.:format?', 'posts#index');
+    map.get('/posts/new.:format?', 'posts#new');
     map.post('/posts.:format?', 'posts#create');
     map.get('/posts/:id.:format?', 'posts#show');
 ```

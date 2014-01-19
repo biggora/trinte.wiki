@@ -6,6 +6,7 @@ How to create Model via [CLI](http://en.wikipedia.org/wiki/Command-line_interfac
 * [Command format](#command-format)
 * [Create a Model](#empty-model)
 * [Create a Model with fields](#fields-model)
+* [Created a Model example](#model-example)
 
 <a name="command-format"></a>
 ### Command format
@@ -31,6 +32,26 @@ Generated files, path like that:
         `-- models
             |-- User.js
             `-- ...
+```
+
+<a name="command-format"></a>
+### Created a Model example
+
+```js
+/**
+ *  Define User Model
+ *  @param {Object} schema
+ *  @return {Object}
+ **/
+module.exports = function(schema){
+    var User = schema.define('user', {
+	         active : { type: Boolean },
+	         name : { type: String },
+	         email : { type: String },
+	         password : { type: String }
+    });
+    return User;
+};
 ```
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

@@ -51,7 +51,7 @@ Will be the following changes:
 var Auth = require('./authorization/local'); 
 
 module.exports = function routes(map) { 
-   ...
+
     // default login page
     map.all( "/login", "apps#login" );
     // default logout route
@@ -61,7 +61,7 @@ module.exports = function routes(map) {
     map.resources( "posts", {
         middleware: [Auth.isLoggedIn( '/login')]
     } );
-   ...
+
 });
 ```
 

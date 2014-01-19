@@ -1,6 +1,6 @@
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**
 
-## Table of contents
+### Table of contents
 * [Create Default Application](#create-default-application)
 * [Usage overview](#usage)
 

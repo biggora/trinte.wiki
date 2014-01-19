@@ -20,7 +20,8 @@
    - Browse your application to [http://localhost:3000](http://localhost:3000)
 On initialization directories tree generated, [like that](https://github.com/biggora/trinte/wiki/Directory-Structure)
 ### Create Application with Session support
- 
+      
+      # add `--sess` argument
       $ trinte -i HelloWorld --sess
 
 Will be the following changes:

@@ -18,6 +18,7 @@ Local middleware setup in `/config/routes.js`
 - [custom helper names / paths for resources](#custom-helper)
 - [named parameters in url helpers](#named-routing)
 - [route with middleware](#middleware)
+- filter methods
 
 <a name="named-routing"></a>
 #### Named route params
@@ -123,5 +124,10 @@ Example:
       users.resources('posts');
     });
 ```
+
+#### Filter Methods
+
+except: ['show']
+
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

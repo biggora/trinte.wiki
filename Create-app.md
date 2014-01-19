@@ -2,9 +2,10 @@
 
 ### Table of contents
 * [Create Default Application](#create-default-application)
-* [Usage overview](#usage)
+* [Create Application with session support](#create-application-with-session-support)
+* [Create Application with authorization support](#create-application-with-authorization-support)
 
-### Create Default Application
+#### Create Default Application
 
       # Create application
       $ trinte -i HelloWorld     
@@ -19,6 +20,15 @@
    - Browse your application to [http://localhost:3000](http://localhost:3000)
 
 ### Create Application with session support
+
+      $ trinte -i HelloWorld --sess
+
+
+
+### Create Application with Authorization support
+
+      $ trinte -i HelloWorld  --auth
+
 
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

@@ -18,7 +18,7 @@ Local middleware setup in `/config/routes.js`
 - [custom helper names / paths for resources](#custom-helper)
 - [named parameters in url helpers](#named-routing)
 - [route with middleware](#middleware)
-- filter methods
+- [filter methods](#filter)
 
 <a name="named-routing"></a>
 #### Named route params
@@ -124,7 +124,7 @@ Example:
       users.resources('posts');
     });
 ```
-
+<a name="filter"></a>
 #### Routes with Filter Methods
 Example `except` param:
 ```js

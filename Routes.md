@@ -127,7 +127,12 @@ Example:
 
 #### Filter Methods
 
-except: ['show']
+```js
+    map.resources('posts',{except: ['show']});
+```
 
+```js
+    map.resources('posts',{only: ['index','show']});
+```
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

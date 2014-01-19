@@ -9,6 +9,7 @@ Welcome to the TrinteJS Javascript MVC WIKI!
   * [Creates a Model](https://github.com/biggora/trinte/wiki/Create-a-Model)
   * [Creates a Controller](https://github.com/biggora/trinte/wiki/Create-a-controller)
   * [Creates a View](https://github.com/biggora/trinte/wiki/Create-a-View)
+  * [Creates a Rest](https://github.com/biggora/trinte/wiki/Create-a-Rest)
   * [Field types](https://github.com/biggora/trinte/wiki/Field-Types)
   * [Runs server](https://github.com/biggora/trinte/wiki/Runs-Server)
 * [Created application](https://github.com/biggora/trinte/wiki/Created-Application)

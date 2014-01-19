@@ -1,5 +1,7 @@
 **[Back to Home](https://github.com/biggora/trinte/wiki)**
 
+[Created Application](https://github.com/biggora/trinte/wiki/Created-Application)
+
 ### Application configuration
 
 `/config/configuration.js`

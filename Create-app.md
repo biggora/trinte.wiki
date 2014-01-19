@@ -1,10 +1,10 @@
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**
 
 ### Table of contents
-* [Create Default Application](#create-default-application)
-* [Create Application with Theme](#create-application-with-theme)
-* [Create Application with session](#create-application-with-session)
-* [Create Application with authorization](#create-application-with-authorization)
+* [Create Default Application](https://github.com/biggora/trinte/wiki/Create-app#create-default-application)
+* [Create Application with Theme](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-theme)
+* [Create Application with session](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-session)
+* [Create Application with authorization](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-authorization)
 
 #### Create Default Application
 ```

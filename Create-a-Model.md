@@ -7,6 +7,7 @@ How to create Model via [CLI](http://en.wikipedia.org/wiki/Command-line_interfac
 * [Create a Model](#empty-model)
 * [Create a Model with fields](#fields-model)
 * [Created a Model example](#model-example)
+* [Field types](#field-types)
 
 <a name="command-format"></a>
 ### Command format
@@ -53,5 +54,16 @@ module.exports = function(schema){
     return User;
 };
 ```
+<a name="field-types"></a>
+### Field types
+Following are all valid field types.
+
+      String
+      Number
+      Date
+      Boolean
+      Text
+
+Learn more on [CaminteJS](http://camintejs.com).
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

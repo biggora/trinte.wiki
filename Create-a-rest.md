@@ -60,13 +60,13 @@ Default response format `JSON`.
 Examples:
 ```
 # Get all posts ordered bi id DESC
-/v1/posts
+GET /v1/posts
 # Get all posts ordered bi id DESC in XML format
-/v1/posts.xml
+GET /v1/posts.xml
 # Get last 10 posts ordered bi id DESC
-/v1/posts/1-10
+GET /v1/posts/1-10
 # Get last 10 active posts ordered bi id ASC
-/v1/posts/1-10?active=1&sort=id
+GET /v1/posts/1-10?active=1&sort=id
 ```
 
 Example JSON response:

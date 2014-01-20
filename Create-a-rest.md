@@ -57,7 +57,7 @@ will provide the following routes:
 
 Example json:
 ```
- >> GET /posts
+ >> GET /v1/posts
 
 << HTTP/1.1 200 OK
 Content-Type: application/json
@@ -90,7 +90,7 @@ Content-Type: application/json
 
 Example xml:
 ```
- >> GET /posts.xml
+ >> GET /v1/posts.xml
 
 << HTTP/1.1 200 OK
 Content-Type: application/xml

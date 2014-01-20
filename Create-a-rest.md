@@ -73,17 +73,17 @@ Content-Type: application/json
   "items": [{
        "id" : 1,
        "active" : 1, 
-       "title" : 'My first Post',
-       "content" : 'Lorem ipsum'
-       "created" : '2014-01-01T19:00:00' 
-       "author" : 'Aleksej Gordejev'
+       "title" : "My first Post",
+       "content" : "Lorem ipsum"
+       "created" : "2014-01-01T19:00:00" 
+       "author" : "Aleksej Gordejev"
   },{
        "id" : 2,
        "active" : 1, 
-       "title" : 'My second Post',
-       "content" : 'Lorem ipsum'
-       "created" : '2014-01-01T19:10:00' 
-       "author" : 'Aleksej Gordejev'
+       "title" : "My second Post",
+       "content" : "Lorem ipsum"
+       "created" : "2014-01-01T19:10:00" 
+       "author" : "Aleksej Gordejev"
   }]
 }
 ```

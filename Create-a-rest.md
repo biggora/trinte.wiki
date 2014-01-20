@@ -54,10 +54,72 @@ will provide the following routes:
 <a name="response-rest"></a>
 ### RestFul queries
 
+Example json:
 ```
- >> GET /users
+ >> GET /posts
 
 << HTTP/1.1 200 OK
+Content-Type: application/json
+{
+  "title": "Posts",
+  "first_page": 1,
+  "curent_page": 1,
+  "total_pages": 1,
+  "items_per_page": 20,
+  "items_total": 0,
+  "items_start": 0,
+  "items_end": 20,
+  "items": [{
+       id : 1,
+       active : 1, 
+       title : 'My first Post',
+       content : 'Lorem ipsum'
+       created : '2014-01-01T19:00:00' 
+       author : 'Aleksej Gordejev'
+  },{
+       id : 2,
+       active1 : 1, 
+       title : 'My second Post',
+       content : 'Lorem ipsum'
+       created : '2014-01-01T19:10:00' 
+       author : 'Aleksej Gordejev'
+  }]
+}
 ```
 
+Example xml:
+```
+ >> GET /posts.xml
+
+<< HTTP/1.1 200 OK
+Content-Type: application/xml
+<root>
+  <title>Posts</title>
+  <first_page>1</first_page>
+  <curent_page>1</curent_page>
+  <total_pages>1</total_pages>
+  <items_per_page>20</items_per_page>
+  <items_total>0</items_total>
+  <items_start>0</items_start>
+  <items_end>20</items_end>
+  <items>
+    <item>
+       <id>1</id>
+       <active>1</active> 
+       <title>My first Post</title>
+       <content>Lorem ipsum</content>
+       <created>2014-01-01T19:00:00</created>
+       <author>Aleksej Gordejev</author>
+    </item>
+    <item>
+       <id>2</id>
+       <active>1</active> 
+       <title>My second Post</title>
+       <content>Lorem ipsum</content>
+       <created>2014-01-01T19:10:00</created>
+       <author>Aleksej Gordejev</author>
+    </item>
+  </items>
+</root>
+```
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

@@ -6,7 +6,7 @@ How to create Controller via [CLI](http://en.wikipedia.org/wiki/Command-line_int
 * [Command format](#command-format)
 * [Create a RestFul](#empty-rest)
 * [RestFul routes](#routes-rest)
-* [RestFul response](#response-rest)
+* [RestFul queries](#response-rest)
 
 
 <a name="command-format"></a>
@@ -37,7 +37,7 @@ Add routes in `/config/routes.js`
            v1.resources("users");
        });
 ```
-
+<a name="routes-rest"></a>
 will provide the following routes:
 
     method    route                          controller#action         helper method
@@ -51,7 +51,13 @@ will provide the following routes:
     PUT       /v1/posts/:id                  v1/posts#update           pathTo.update_v1_post(post)
     DELETE    /v1/posts                      v1/posts#destroyall       pathTo.destroy_v1_posts()
 
-<a name="empty-rest"></a>
-### Create a default RestFul with namespace 
+<a name="response-rest"></a>
+### RestFul queries
+
+```
+ >> GET /users
+
+<< HTTP/1.1 200 OK
+```
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

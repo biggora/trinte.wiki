@@ -42,22 +42,27 @@ will provide the following routes:
 
     method    route                          controller#action         helper method
     ---------------------------------------------------------------------------------
-    GET       /v1/posts                      v1/posts#index            pathTo.v1_posts()
-    GET       /v1/posts/skip-limit           v1/posts#index            pathTo.v1_posts(skip, limit)
-    GET       /v1/posts/:id                  v1/posts#show             pathTo.show_v1_post(post)
-    POST      /v1/posts                      v1/posts#create           pathTo.create_v1_posts()
-    GET       /v1/posts/new                  v1/posts#new              pathTo.new_v1_post()
-    GET       /v1/posts/edit/:id             v1/posts#edit             pathTo.edit_v1_post(post)
-    DELETE    /v1/posts/:id                  v1/posts#destroy          pathTo.destroy_v1_post(post)
-    PUT       /v1/posts/:id                  v1/posts#update           pathTo.update_v1_post(post)
-    DELETE    /v1/posts                      v1/posts#destroyall       pathTo.destroy_v1_posts()
+    GET       /v1/posts.:format              v1/posts#index            pathTo.v1_posts()
+    GET       /v1/posts/skip-limit.:format   v1/posts#index            pathTo.v1_posts(skip, limit)
+    GET       /v1/posts/:id.:format          v1/posts#show             pathTo.show_v1_post(post)
+    POST      /v1/posts.:format              v1/posts#create           pathTo.create_v1_posts()
+    GET       /v1/posts/new.:format          v1/posts#new              pathTo.new_v1_post()
+    GET       /v1/posts/edit/:id.:format     v1/posts#edit             pathTo.edit_v1_post(post)
+    DELETE    /v1/posts/:id.:format          v1/posts#destroy          pathTo.destroy_v1_post(post)
+    PUT       /v1/posts/:id.:format          v1/posts#update           pathTo.update_v1_post(post)
+    DELETE    /v1/posts.:format              v1/posts#destroyall       pathTo.destroy_v1_posts()
+
+Default response format `JSON`.
 
 <a name="response-rest"></a>
 ### RestFul queries
 
+Examples:
 ```
 # Get all posts ordered bi id DESC
 /v1/posts
+# Get all posts ordered bi id DESC in XML format
+/v1/posts.xml
 # Get last 10 posts ordered bi id DESC
 /v1/posts/1-10
 # Get last 10 active posts ordered bi id ASC

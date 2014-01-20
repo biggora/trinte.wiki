@@ -64,7 +64,7 @@ GET /v1/posts.xml
 # Get last 10 posts ordered bi id DESC
 GET /v1/posts/1-10
 # Get last 10 active posts ordered bi id ASC
-GET /v1/posts/1-10?active=1&sort=id
+GET /v1/posts/1-10?active=1&title=MyFirst&sort=id
 ```
 
 Example JSON response:

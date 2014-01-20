@@ -55,12 +55,17 @@ will provide the following routes:
 <a name="response-rest"></a>
 ### RestFul queries
 
-Example json:
 ```
- >> GET /v1/posts
+# Get all posts ordered bi id DESC
+/v1/posts
+# Get last 10 posts ordered bi id DESC
+/v1/posts/1-10
+# Get last 10 active posts ordered bi id ASC
+/v1/posts/1-10?active=1&sort=id
+```
 
-<< HTTP/1.1 200 OK
-Content-Type: application/json
+Example JSON response:
+```
 {
   "title": "Posts",
   "first_page": 1,
@@ -88,12 +93,8 @@ Content-Type: application/json
 }
 ```
 
-Example xml:
+Example XML response:
 ```
- >> GET /v1/posts.xml
-
-<< HTTP/1.1 200 OK
-Content-Type: application/xml
 <root>
   <title>Posts</title>
   <first_page>1</first_page>

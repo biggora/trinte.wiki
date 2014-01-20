@@ -4,9 +4,9 @@ How to create Controller via [CLI](http://en.wikipedia.org/wiki/Command-line_int
 
 ## Table of contents
 * [Command format](#command-format)
-* [Create a RestFul](#empty-rest)
-* [RestFul routes](#routes-rest)
-* [RestFul queries](#response-rest)
+* [Create a REST](#empty-rest)
+* [REST routes](#routes-rest)
+* [REST requests](#response-rest)
 
 
 <a name="command-format"></a>
@@ -14,7 +14,7 @@ How to create Controller via [CLI](http://en.wikipedia.org/wiki/Command-line_int
       format: trinte -g rest [rest name] [field(s)]
 
 <a name="empty-rest"></a>
-### Create a default RestFul with namespace 
+### Create a default REST with namespace 
 
     $ trinte -g rest v1#Post active:bool title content:text created:date author
 
@@ -34,7 +34,7 @@ Generated files, path like that:
 Add routes in `/config/routes.js`
 ```js
        map.namespace("v1",function(v1){
-           v1.resources("users");
+           v1.resources("posts");
        });
 ```
 <a name="routes-rest"></a>
@@ -53,9 +53,9 @@ will provide the following routes:
 Default response format `JSON`.
 
 <a name="response-rest"></a>
-### RestFul queries
+### REST requests
 
-Examples:
+Example REST requests:
 ```
 # Get all posts ordered bi id DESC
 GET /v1/posts

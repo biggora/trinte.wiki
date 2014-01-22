@@ -43,7 +43,7 @@ will provide the following routes:
     method    route                           controller#action         helper method
     ---------------------------------------------------------------------------------
     GET       /v1/posts.:format?              v1/posts#index            pathTo.v1_posts()
-    GET       /v1/posts/skip-limit.:format?   v1/posts#index            pathTo.v1_posts(skip, limit)
+    GET       /v1/posts/skip-limit.:format?   v1/posts#index            pathTo.paging_v1_posts(skip, limit)
     GET       /v1/posts/:id.:format?          v1/posts#show             pathTo.show_v1_post(post)
     POST      /v1/posts.:format?              v1/posts#create           pathTo.create_v1_posts()
     DELETE    /v1/posts/:id.:format?          v1/posts#destroy          pathTo.destroy_v1_post(post)

@@ -7,6 +7,8 @@ How to create Model via [CLI](http://en.wikipedia.org/wiki/Command-line_interfac
 * [Create a Model](#empty-model)
 * [Create a Model with fields](#fields-model)
 * [Created a Model example](#model-example)
+* [Model Extending](#model-extend)
+* [Model Validation](#field-validation)
 * [Field types](#field-types)
 
 <a name="command-format"></a>
@@ -65,5 +67,29 @@ Following are all valid field types.
       Text
 
 Learn more on [CaminteJS](http://camintejs.com).
+
+<a name="field-extend"></a>
+### Model Extending
+
+
+<a name="field-validation"></a>
+### Setup Model Validation
+set validation in ModelsHelper file, location in project `/app/helpers/ModelsHelper.js`
+```js
+User.validatesPresenceOf('name', 'email')
+User.validatesLengthOf('password', {min: 5, message: {min: 'Password is too short'}});
+User.validatesInclusionOf('gender', {in: ['male', 'female']});
+User.validatesExclusionOf('domain', {in: ['www', 'billing', 'admin']});
+User.validatesNumericalityOf('age', {int: true});
+User.validatesUniquenessOf('email', {message: 'email is not unique'});
+```
+check validation in controller.
+```js
+user.isValid(function (valid) {
+    if (!valid) {
+        user.errors // hash of errors {attr: [errmessage, errmessage, ...], attr: ...}
+    }
+});
+```
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

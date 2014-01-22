@@ -1,7 +1,17 @@
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**
 
+* [Command format](https://github.com/biggora/trinte/wiki/Command-format)
+* [Create and initialize app](https://github.com/biggora/trinte/wiki/Create-App)
+* [Creates a Scaffold](https://github.com/biggora/trinte/wiki/Create-a-Scaffold)
+* [Creates a Model](https://github.com/biggora/trinte/wiki/Create-a-Model)
+* [Creates a Controller](https://github.com/biggora/trinte/wiki/Create-a-controller)
+* [Creates a View](https://github.com/biggora/trinte/wiki/Create-a-View)
+* [Creates a Rest](https://github.com/biggora/trinte/wiki/Create-a-Rest)
+* [Field types](https://github.com/biggora/trinte/wiki/Create-a-Model#field-types)
+* [Runs server](https://github.com/biggora/trinte/wiki/Runs-Server)
 
  Usage: 
+
     trinte command [argument(s)] [option(s)]
  
  Commands:

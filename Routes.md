@@ -101,6 +101,7 @@ This will create the following routes:
     method    route                          controller#action         helper method
     ---------------------------------------------------------------------------------
     GET       /posts                         posts#index               pathTo.articles()
+    GET       /posts/:skip-:limit            posts#index               pathTo.paging_articles(skip, limit)
     GET       /posts/:id                     posts#show                pathTo.show_article(post)
     POST      /posts                         posts#create              pathTo.create_articles()
     GET       /posts/new                     posts#new                 pathTo.new_article()
@@ -118,6 +119,7 @@ This will create the following routes:
     method    route                          controller#action         helper method
     ---------------------------------------------------------------------------------
     GET       /articles                      posts#index               pathTo.posts()
+    GET       /articles/:skip-:limit         posts#index               pathTo.paging_posts(skip, limit)
     GET       /articles/:id                  posts#show                pathTo.show_post(post)
     POST      /articles                      posts#create              pathTo.create_posts()
     GET       /articles/new                  posts#new                 pathTo.new_post()

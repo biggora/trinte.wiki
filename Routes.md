@@ -40,6 +40,7 @@ Will generate the following routes:
     method    route                          controller#action   helper method
     --------------------------------------------------------------------------
     GET       /posts                         posts#index         pathTo.posts()
+    GET       /posts/:skip-:limit            posts#index         pathTo.paging_posts()
     GET       /posts/:id                     posts#show          pathTo.show_post(post)
     POST      /posts                         posts#create        pathTo.create_posts()
     GET       /posts/new                     posts#new           pathTo.new_post()
@@ -80,6 +81,7 @@ Will generate the following routes:
     method    route                          controller#action         helper method
     ---------------------------------------------------------------------------------
     GET       /admin/posts                   admin/posts#index         pathTo.admin_posts()
+    GET       /admin/posts/:skip-:limit      admin/posts#index         pathTo.paging_admin_posts(skip, limit)
     GET       /admin/posts/:id               admin/posts#show          pathTo.show_admin_post(post)
     POST      /admin/posts                   admin/posts#create        pathTo.create_admin_posts()
     GET       /admin/posts/new               admin/posts#new           pathTo.new_admin_post()

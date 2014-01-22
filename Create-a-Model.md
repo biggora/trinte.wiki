@@ -70,7 +70,17 @@ Learn more on [CaminteJS](http://camintejs.com).
 
 <a name="field-extend"></a>
 ### Model Extending
-
+```js
+module.exports = function(schema){
+    var Post = schema.define('Post', {
+            active : { type : Boolean, 'default' : 1, index : true },
+            title : { type: String, index : true },
+	    content : { type: schema.Text },
+	    tags : { type: schema.JSON }
+    });
+    return Post;
+};
+```
 
 <a name="field-validation"></a>
 ### Setup Model Validation

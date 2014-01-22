@@ -1,4 +1,4 @@
-**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+**[Back to Home](https://github.com/biggora/trinte/wiki)**
 
 * [Command format](https://github.com/biggora/trinte/wiki/Command-format)
 * [Create and initialize app](https://github.com/biggora/trinte/wiki/Create-App)
@@ -56,4 +56,4 @@
 
 
 
-**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+**[Back to Home](https://github.com/biggora/trinte/wiki)**

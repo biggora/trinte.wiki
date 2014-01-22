@@ -1,7 +1,8 @@
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**
 
 
-Usage: trinte command [argument(s)] [option(s)]
+ Usage: 
+    trinte command [argument(s)] [option(s)]
  
  Commands:
 

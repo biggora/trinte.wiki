@@ -10,11 +10,11 @@
 * [Field types](https://github.com/biggora/trinte/wiki/Create-a-Model#field-types)
 * [Runs server](https://github.com/biggora/trinte/wiki/Runs-Server)
 
-Usage: 
+#### Usage: 
 
     trinte command [argument(s)] [option(s)]
  
-Commands:
+#### Commands:
 
     -h, --help [name]            output usage information
     -V, --version                output the version number
@@ -24,7 +24,7 @@ Commands:
     -c, --cluster [port]         run the application using the cluster module.
     -g, --generate <generator>   run a generator
     
-Options:     
+#### Options:     
  
     --sess                       session store
     --auth                       authorization support
@@ -33,7 +33,7 @@ Options:
                                  drivers - redis|mongodb|mysql|sqlite3|postgres
                                  defaults to memory
             
-Generators:
+#### Generators:
 
     controller <name>  [args]    Creates a controller
     model      <name>  [args]    Creates a model
@@ -43,7 +43,7 @@ Generators:
     test       <name>  [args]    Creates a test
     help       [name]            Show help 
 
- Examples:
+#### Examples:
   
     # create new mvc project
     $ trinte -i Test -sess -auth

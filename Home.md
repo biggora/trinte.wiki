@@ -17,6 +17,7 @@ Welcome to the TrinteJS Javascript MVC WIKI!
     * [Create a Scaffold with fields](https://github.com/biggora/trinte/wiki/Create-a-Scaffold#fields-scaffold)
     * [Create a Scaffold with namespace](https://github.com/biggora/trinte/wiki/Create-a-Scaffold#namespace-scaffold)
   * [Creates a Model](https://github.com/biggora/trinte/wiki/Create-a-Model)
+    * [Create a Model with fields](https://github.com/biggora/trinte/wiki/Create-a-Model#fields-model)
   * [Creates a Controller](https://github.com/biggora/trinte/wiki/Create-a-controller)
     * [Create a Controller with actions](https://github.com/biggora/trinte/wiki/Create-a-controller#actions-controller)
     * [Create a Controller with namespace](https://github.com/biggora/trinte/wiki/Create-a-controller#namespace-controller)

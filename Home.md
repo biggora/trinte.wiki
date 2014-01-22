@@ -1,9 +1,10 @@
 Welcome to the TrinteJS Javascript MVC WIKI!
 
-## Table of contents
+### Table of contents
 * [Get started!](https://github.com/biggora/trinte/wiki/Get-started)
 * [Usage overview](https://github.com/biggora/trinte/wiki/Command-format)
   * [Command format](https://github.com/biggora/trinte/wiki/Command-format)
+    * [Command format](https://github.com/biggora/trinte/wiki/Command-format)
   * [Create and initialize app](https://github.com/biggora/trinte/wiki/Create-App)
   * [Creates a Scaffold](https://github.com/biggora/trinte/wiki/Create-a-Scaffold)
   * [Creates a Model](https://github.com/biggora/trinte/wiki/Create-a-Model)

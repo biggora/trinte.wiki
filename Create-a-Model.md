@@ -1,4 +1,4 @@
-**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+**[Back to Home](https://github.com/biggora/trinte/wiki)**
 
 How to create Model via [CLI](http://en.wikipedia.org/wiki/Command-line_interface) [TrinteJS MVC](http://www.trintejs.com/)
 
@@ -83,6 +83,7 @@ module.exports = function(schema){
     return Post;
 };
 ```
+Learn more on [CaminteJS](http://camintejs.com).
 
 <a name="field-validation"></a>
 ### Setup Model Validations
@@ -104,6 +105,7 @@ user.isValid(function (valid) {
     }
 });
 ```
+Learn more on [CaminteJS](http://camintejs.com).
 
 <a name="field-relationships"></a>
 ### Setup Models Relationships
@@ -132,5 +134,6 @@ user.save(function (err) {
     post.save(console.log);
 });
 ```
+Learn more on [CaminteJS](http://camintejs.com).
 
-**[Back to Documentation](https://github.com/biggora/trinte/wiki)**
+**[Back to Home](https://github.com/biggora/trinte/wiki)**

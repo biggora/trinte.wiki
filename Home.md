@@ -1,7 +1,7 @@
 Welcome to the TrinteJS Javascript MVC WIKI!
 
 ### Table of contents
-* [Get started!](https://github.com/biggora/trinte/wiki/Get-started)
+* [Get started!](https://github.com/biggora/trinte#get-started)
 * [Usage overview](https://github.com/biggora/trinte/wiki/Command-format)
   * [Command format](https://github.com/biggora/trinte/wiki/Command-format)
     * [Usage](https://github.com/biggora/trinte/wiki/Command-format#usage)

@@ -4,7 +4,7 @@
   * [Application configuration](https://github.com/biggora/trinte/wiki/Application-configuration)
   * [Directory structure](https://github.com/biggora/trinte/wiki/Directory-Structure)
   * [Routing and params](https://github.com/biggora/trinte/wiki/Routes)
-  * [Param pre-condition functions](https://github.com/biggora/trinte/wiki/Routes#params)
+  * [Param pre-condition functions](https://github.com/biggora/trinte/wiki/Routes#wiki-param-pre-condition-functions)
   * [Middleware](https://github.com/biggora/trinte/wiki/Middleware)
 
 ### Routes

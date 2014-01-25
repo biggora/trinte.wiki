@@ -4,6 +4,7 @@
   * [Application configuration](https://github.com/biggora/trinte/wiki/Application-configuration)
   * [Directory structure](https://github.com/biggora/trinte/wiki/Directory-Structure)
   * [Routing and params](https://github.com/biggora/trinte/wiki/Routes)
+  * [Param pre-condition functions](https://github.com/biggora/trinte/wiki/Routes#params)
   * [Middleware](https://github.com/biggora/trinte/wiki/Middleware)
 
 ### Routes
@@ -179,6 +180,18 @@ instead of:
 ```js
     map.get('/posts.:format?','posts#index');
     map.get('/posts/:id.:format?','posts#show');
+```
+<a name="params"></a>
+#### Param pre-condition functions
+```js
+    app.param('id', /^[A-Za-z0-9]+$/);
+    app.param('om', /^\d+$/);
+    app.param('to', /^\d+$/);
+    app.param('controller', /^[a-zA-Z]+$/);
+    app.param('action', /^[a-zA-Z]+$/);
+    app.param('format', /^[a-zA-Z]+$/);
+    app.param('from', /^\d+$/);
+    app.param('to', /^\d+$/);
 ```
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

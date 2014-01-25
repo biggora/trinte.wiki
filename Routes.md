@@ -183,6 +183,8 @@ instead of:
 ```
 <a name="params"></a>
 #### Param pre-condition functions
+
+`/config/params.js`
 ```js
     app.param('id', /^[A-Za-z0-9]+$/);
     app.param('controller', /^[a-zA-Z]+$/);

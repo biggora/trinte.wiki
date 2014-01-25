@@ -33,7 +33,6 @@ Welcome to the TrinteJS Javascript MVC WIKI!
   * [Directory structure](https://github.com/biggora/trinte/wiki/Directory-Structure)
   * [Routing and params](https://github.com/biggora/trinte/wiki/Routes)
   * [Middleware](https://github.com/biggora/trinte/wiki/Middleware)
-  * [Application Params](https://github.com/biggora/trinte/wiki/Params)
   * [Application Helper](https://github.com/biggora/trinte/wiki/Helpers)
   * [Views Helper](https://github.com/biggora/trinte/wiki/Helpers#views-helper)
   * [Models Helper](https://github.com/biggora/trinte/wiki/Helpers#models-helper)

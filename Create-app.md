@@ -8,6 +8,7 @@
 * [Create Application with file Uploader](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-uploader)
 * [Create Application with Recaptcha](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-recaptcha)
 * [Create Application with Mailer](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-mailer)
+* [Create Application with Shopping Cart](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-shopping-cart)
 
 #### Create Default Application
 ```

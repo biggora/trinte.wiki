@@ -103,6 +103,7 @@ module.exports = function routes(map) {
      **/
 });
 ```
+
 ### Create Application with Mailer
 
       $ trinte -i HelloWorld  --mailer
@@ -117,6 +118,25 @@ var Mail = require('./addons/mailer');
 module.exports = function routes(map) { 
 
     map.post('/sendmail', Mail.mailSender());
+
+});
+```
+
+### Create Application with Shopping Cart
+Session required.
+
+      $ trinte -i HelloWorld  --cart
+
+- Add file `/config/addons/cart.js` [code here](https://gist.github.com/biggora/3d84528842cabed68d60)
+- Rewrite file `/config/routes.js` 
+
+```js
+var Cart = require('./addons/cart');
+
+module.exports = function routes(map) { 
+
+    map.get('/cart', Cart.getProductFromCart());
+    map.post('/cart', Cart.addProductToCart());
 
 });
 ```

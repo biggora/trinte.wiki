@@ -82,4 +82,23 @@ module.exports = function routes(map) {
 
 });
 ```
+
+### Create Application with Recaptcha
+
+      $ trinte -i HelloWorld  --recaptcha
+
+- Add deps to `recaptcha` module
+- Add file `/config/addons/recaptcha.js` [example](https://gist.github.com/biggora/f1cdc260e4ca6ce524fb)
+- Rewrite file `/config/routes.js` 
+
+```js
+var Recaptcha = require('./addons/recaptcha');
+
+module.exports = function routes(map) { 
+    /**
+     * recapcha middleware usage Recaptcha.middleware()
+     **/
+});
+```
+
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

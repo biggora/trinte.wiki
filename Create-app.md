@@ -5,6 +5,9 @@
 * [Create Application with Theme](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-theme)
 * [Create Application with session](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-session)
 * [Create Application with authorization](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-authorization)
+* [Create Application with file Uploader](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-uploader)
+* [Create Application with Recaptcha](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-recaptcha)
+* [Create Application with Mailer](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-mailer)
 
 #### Create Default Application
 ```

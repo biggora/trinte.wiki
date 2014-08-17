@@ -44,7 +44,7 @@ Will be the following changes:
       $ trinte -i HelloWorld  --auth
 
 - Add deps to `trinte-auth`, `passport` and `passport-local` modules
-- Add file `/config/authorization/local.js` [example](https://gist.github.com/biggora/8509314)
+- Add file `/config/authorization/local.js` [code here](https://gist.github.com/biggora/8509314)
 - Rewrite file `/config/routes.js` 
 
 ```js
@@ -70,7 +70,7 @@ module.exports = function routes(map) {
       $ trinte -i HelloWorld  --uploader
 
 - Add deps to `express-uploader`, `gm` and `node-uuid` modules
-- Add file `/config/addons/uploader.js` [example](https://gist.github.com/biggora/e1078c00c87e54de6bac)
+- Add file `/config/addons/uploader.js` [code here](https://gist.github.com/biggora/e1078c00c87e54de6bac)
 - Rewrite file `/config/routes.js` 
 
 ```js
@@ -88,7 +88,7 @@ module.exports = function routes(map) {
       $ trinte -i HelloWorld  --recaptcha
 
 - Add deps to `recaptcha` module
-- Add file `/config/addons/recaptcha.js` [example](https://gist.github.com/biggora/f1cdc260e4ca6ce524fb)
+- Add file `/config/addons/recaptcha.js` [code here](https://gist.github.com/biggora/f1cdc260e4ca6ce524fb)
 - Rewrite file `/config/routes.js` 
 
 ```js
@@ -98,6 +98,23 @@ module.exports = function routes(map) {
     /**
      * recapcha middleware usage Recaptcha.middleware()
      **/
+});
+```
+### Create Application with Mailer
+
+      $ trinte -i HelloWorld  --mailer
+
+- Add deps to `nodemailer` module
+- Add file `/config/addons/mailer.js` [code here](https://gist.github.com/biggora/d0cea7278e73c0470373)
+- Rewrite file `/config/routes.js` 
+
+```js
+var Mail = require('./addons/mailer');
+
+module.exports = function routes(map) { 
+
+    map.post('/sendmail', Mail.mailSender());
+
 });
 ```
 

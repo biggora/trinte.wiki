@@ -65,5 +65,21 @@ module.exports = function routes(map) {
 });
 ```
 
+### Create Application with Uploader
 
+      $ trinte -i HelloWorld  --uploader
+
+- Add deps to `express-uploader`, `gm` and `node-uuid` modules
+- Add file `/config/addons/uploader.js` [example](https://gist.github.com/biggora/e1078c00c87e54de6bac)
+- Rewrite file `/config/routes.js` 
+
+```js
+var Uploader = require('./addons/uploader');
+
+module.exports = function routes(map) { 
+
+    map.post('/uploading', Uploader.middleware());
+
+});
+```
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

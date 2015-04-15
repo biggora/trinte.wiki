@@ -26,6 +26,22 @@
 
 On initialization directories tree generated, [like that](https://github.com/biggora/trinte/wiki/Directory-Structure)
 
+
+### Create Application with database
+
+      $ trinte -i HelloWorld  --db sqlite3:./db/main.sqlite
+
+- Rewrite file `/config/database.js` 
+
+```js
+module.exports = {
+    db: {
+        driver     : "sqlite3",
+        database   : "./db/main.sqlite"
+    }
+};
+```
+
 ### Create Application with Theme
 Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `violet`. Default theme `violet`.
 ```      

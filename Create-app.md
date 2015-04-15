@@ -28,7 +28,7 @@
 On initialization directories tree generated, [like that](https://github.com/biggora/trinte/wiki/Directory-Structure)
 
 
-### Create Application with database
+#### Create Application with database
 
       $ trinte -i HelloWorld  --db sqlite3:./db/main.sqlite
 
@@ -43,7 +43,7 @@ module.exports = {
 };
 ```
 
-### Create Application with Theme
+#### Create Application with Theme
 Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `violet`. Default theme `violet`.
 ```      
       # add `--theme` argument
@@ -51,7 +51,7 @@ Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `viole
 ```
 See themes [here](http://www.trintejs.com/).
 
-### Create Application with Session
+#### Create Application with Session
 ```      
       # add `--sess` argument
       $ trinte -i HelloWorld --sess
@@ -60,7 +60,7 @@ Will be the following changes:
 - Add deps to `connect-caminte` module
 - Rewrite file `/config/session.js` [code here](https://gist.github.com/biggora/8508814)
 
-### Create Application with Authorization
+#### Create Application with Authorization
 
       $ trinte -i HelloWorld  --auth
 
@@ -86,7 +86,7 @@ module.exports = function routes(map) {
 });
 ```
 
-### Create Application with Uploader
+#### Create Application with Uploader
 
       $ trinte -i HelloWorld  --uploader
 
@@ -104,7 +104,7 @@ module.exports = function routes(map) {
 });
 ```
 
-### Create Application with Recaptcha
+#### Create Application with Recaptcha
 
       $ trinte -i HelloWorld  --recaptcha
 
@@ -122,7 +122,7 @@ module.exports = function routes(map) {
 });
 ```
 
-### Create Application with Mailer
+#### Create Application with Mailer
 
       $ trinte -i HelloWorld  --mailer
 
@@ -140,7 +140,7 @@ module.exports = function routes(map) {
 });
 ```
 
-### Create Application with Shopping Cart
+#### Create Application with Shopping Cart
 Session required.
 
       $ trinte -i HelloWorld  --cart

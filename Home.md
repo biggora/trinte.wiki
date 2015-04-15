@@ -10,6 +10,7 @@ Welcome to the TrinteJS Javascript MVC WIKI!
     * [Generators](https://github.com/biggora/trinte/wiki/Command-format#generators)
   * [Create and initialize app](https://github.com/biggora/trinte/wiki/Create-App)
     * [Create Default Application](https://github.com/biggora/trinte/wiki/Create-app#create-default-application)
+    * [Create Application with Database](https://github.com/biggora/trinte/wiki/Create-App#create-application-with-database)
     * [Create Application with Theme](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-theme)
     * [Create Application with session](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-session)
     * [Create Application with authorization](https://github.com/biggora/trinte/wiki/Create-app#create-application-with-authorization)

@@ -36,7 +36,7 @@ On initialization directories tree generated, like that:
     |       |-- errors
     |       |   |-- 404.ejs
     |       |   |-- ...
-    |       }   `-- 500.ejs
+    |       |   `-- 500.ejs
     |       |-- default_layout.ejs
     |       |-- error_layout.ejs
     |       `-- messages.ejs

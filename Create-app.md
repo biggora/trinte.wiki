@@ -32,6 +32,7 @@ On initialization directories tree generated, [like that](https://github.com/big
 
       $ trinte -i HelloWorld  --db sqlite3:./db/main.sqlite
 
+- Add deps to database driver module
 - Rewrite file `/config/database.js` 
 
 ```js

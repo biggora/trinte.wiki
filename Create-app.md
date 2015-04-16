@@ -91,7 +91,7 @@ module.exports = function routes(map, app) {
     // default logout route
     map.all( "/logout", Auth.logOut( '/' ) );
 
-    // add Auth middleware 
+    // adding Auth middleware examples:
 
     // for Named routes
     map.get('/post/:id', 'posts#show', [Auth.isLoggedIn( '/login')]);
@@ -129,6 +129,9 @@ module.exports = function routes(map, app) {
 
 });
 ```
+
+
+
 
 #### Create Application with Recaptcha
 

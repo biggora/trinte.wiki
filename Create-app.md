@@ -129,9 +129,7 @@ module.exports = function routes(map, app) {
 
 });
 ```
-
-
-
+For more information about the configuration of uploader, [see here](https://github.com/biggora/express-uploader)
 
 #### Create Application with Recaptcha
 
@@ -150,6 +148,18 @@ module.exports = function routes(map, app) {
      **/
 });
 ```
+access to recaptcha from the controller:
+```js
+module.exports = {
+    ...
+    'index': function(req, res, next) {
+         var recaptcha = req.locals.recaptcha;
+         ...
+    }
+}
+```
+
+For more information about the configuration of `recaptcha`, [see here](https://www.npmjs.com/package/recaptcha)
 
 #### Create Application with Mailer
 
@@ -168,6 +178,8 @@ module.exports = function routes(map, app) {
 
 });
 ```
+For more information about the configuration of `nodemailer`, [see here](https://github.com/andris9/Nodemailer)
+
 
 #### Create Application with Shopping Cart
 Session required.

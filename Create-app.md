@@ -70,6 +70,7 @@ module.exports = {
          var sess = req.session;
          ...
     }
+}
 ```
 
 #### Create Application with Authorization
@@ -90,11 +91,24 @@ module.exports = function routes(map, app) {
     // default logout route
     map.all( "/logout", Auth.logOut( '/' ) );
 
-    // add middleware 
+    // add Auth middleware 
+
+    // for Named routes
+    map.get('/post/:id', 'posts#show', [Auth.isLoggedIn( '/login')]);
+
+    // for Singleton resources
     map.resources( "posts", {
         middleware: [Auth.isLoggedIn( '/login')]
-    } );
+    });
 
+    // for Namespaces
+    map.namespace('api', {
+        middleware: [Auth.isLoggedIn( '/login')]
+    }, function (api) {
+        api.resources("fligths");
+        api.resources("airports");
+        ...
+    });
 });
 ```
 

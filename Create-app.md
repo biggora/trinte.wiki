@@ -43,6 +43,7 @@ module.exports = {
     }
 };
 ```
+For more information about the configuration of access to the database server, [see here](https://github.com/biggora/trinte/wiki/Application-configuration#database-configuration).
 
 #### Create Application with Theme
 Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `violet`. Default theme `violet`.
@@ -61,6 +62,16 @@ Will be the following changes:
 - Add deps to `connect-caminte` module
 - Rewrite file `/config/session.js` [code here](https://gist.github.com/biggora/8508814)
 
+access to session data from the controller:
+```js
+module.exports = {
+    ...
+    'index': function(req, res, next) {
+         var sess = req.session;
+         ...
+    }
+```
+
 #### Create Application with Authorization
 
       $ trinte -i HelloWorld  --auth
@@ -72,7 +83,7 @@ Will be the following changes:
 ```js
 var Auth = require('./authorization/local'); 
 
-module.exports = function routes(map) { 
+module.exports = function routes(map, app) { 
 
     // default login page
     map.all( "/login", "apps#login" );
@@ -98,7 +109,7 @@ module.exports = function routes(map) {
 ```js
 var Uploader = require('./addons/uploader');
 
-module.exports = function routes(map) { 
+module.exports = function routes(map, app) { 
 
     map.post('/uploading', Uploader.middleware());
 
@@ -116,7 +127,7 @@ module.exports = function routes(map) {
 ```js
 var Recaptcha = require('./addons/recaptcha');
 
-module.exports = function routes(map) { 
+module.exports = function routes(map, app) { 
     /**
      * recapcha middleware usage Recaptcha.middleware()
      **/
@@ -134,7 +145,7 @@ module.exports = function routes(map) {
 ```js
 var Mail = require('./addons/mailer');
 
-module.exports = function routes(map) { 
+module.exports = function routes(map, app) { 
 
     map.post('/sendmail', Mail.mailSender());
 
@@ -152,7 +163,7 @@ Session required.
 ```js
 var Cart = require('./addons/cart');
 
-module.exports = function routes(map) { 
+module.exports = function routes(map, app) { 
 
     map.get('/cart', Cart.getProductFromCart());
     map.post('/cart', Cart.addProductToCart());

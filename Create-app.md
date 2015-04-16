@@ -200,5 +200,17 @@ module.exports = function routes(map, app) {
 
 });
 ```
+access to cart data from the controller:
+```js
+module.exports = {
+    ...
+    'index': function(req, res, next) {
+         var cart = req.session.cart;
+         ...
+    }
+}
+```
+access to cart data from the view use `cart` variable.
+
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

@@ -111,6 +111,7 @@ module.exports = function routes(map, app) {
     });
 });
 ```
+For more information about of routing, [see here](https://github.com/biggora/trinte/wiki/Routes)
 
 #### Create Application with Uploader
 

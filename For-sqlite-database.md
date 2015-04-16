@@ -1,17 +1,18 @@
 **[Back to Home](https://github.com/biggora/trinte/wiki)**
 
-### Database configuration
+#### Database configuration
   * [For MongoDB database](https://github.com/biggora/trinte/wiki/For-MongoDB-database)
   * [For MySQL database](https://github.com/biggora/trinte/wiki/For-MySQL-database)
   * [For Redis database](https://github.com/biggora/trinte/wiki/For-Redis-database)
   * [For SQLite database](https://github.com/biggora/trinte/wiki/For-SQLite-database)
 
-### Example
+#### Example
+you must first create a directory.
 ```js
 module.exports = {
     db: {
          driver     : "sqlite3",
-         database   : "/db/mySite.db"
+         database   : "./db/mySite.db"
     } ...
 ```
 

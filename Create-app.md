@@ -219,7 +219,7 @@ access to cart data from the view use `cart` variable.
       $ trinte -i HelloWorld  --socket
 
 - Rewrite file `/config/routes.js` 
-- Add `<script src="/socket.io/socket.io.js"></script>` in to `_layout.ejs`
+- Add `<script src="/socket.io/socket.io.js"></script>` in to `views/_layout.ejs`
 
 ```js
 

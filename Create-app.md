@@ -46,12 +46,12 @@ module.exports = {
 For more information about the configuration of access to the database server, [see here](https://github.com/biggora/trinte/wiki/Application-configuration#database-configuration).
 
 #### Create Application with Theme
-Available 7 themes `default`, `black`, `blue`, `green`, `orange`, `pink`, `violet`. Default theme `violet`.
+Available 9 themes `default`, `cerulean`, `cosmo`, `cyborg`, `flatly`, `united`, `yeti`, `simplex`, `sandstone`. Default theme `default`.
 ```      
       # add `--theme` argument
-      $ trinte -i HelloWorld --theme default
+      $ trinte -i HelloWorld --theme cosmo
 ```
-See themes [here](http://www.trintejs.com/).
+See themes [here](https://bootswatch.com/default/).
 
 #### Create Application with Session
 ```      

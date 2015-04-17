@@ -16,6 +16,31 @@
 
 #### Dictionaries
 
+```
+    .
+    `-- config
+        `-- locales
+            |-- en.yml
+            |-- ...
+            `-- ru.yml
+```
+
 #### Translate in Controller
 
+```js
+module.exports = {
+    ...
+    'index': function(req, res, next) {
+         var title = res.locals.t('main.title');
+
+    ...
+    }
+}
+```
 #### Translate in View
+
+```html
+   <h1><%- t('main.title') %></h1>
+
+```
+

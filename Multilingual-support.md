@@ -26,7 +26,9 @@ Dictionaries located `config/locales/*`, writed in the YAML Format.
 ```
 
 #### #t(key, [val])
-
+   Parameters:
+      key  String
+      val  String
 
 #### Translation in the Controller
 

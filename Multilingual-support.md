@@ -7,8 +7,8 @@
 
 ```
     .
-    |-- config
-        |-- locales
+    `-- config
+        `-- locales
             |-- en.yml
             |-- ...
             `-- ru.yml

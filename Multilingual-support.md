@@ -1,4 +1,4 @@
-* [Dictionaries](https://github.com/biggora/trinte#get-started)
+* [Dictionaries](https://github.com/biggora/trinte/wiki/Multilingual-support#dictionaries)
 * [Translate in Controller](https://github.com/biggora/trinte/wiki/Command-format)
 * [Translate in View](https://github.com/biggora/trinte/wiki/Command-format)
 

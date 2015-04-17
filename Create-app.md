@@ -212,5 +212,35 @@ module.exports = {
 ```
 access to cart data from the view use `cart` variable.
 
+#### Create Application with Socket support
+
+
+      $ trinte -i HelloWorld  --socket
+
+- Rewrite file `/config/routes.js` 
+
+```js
+
+module.exports = function routes(map, app) { 
+
+       app.io.on('connection', function (socket) {
+          if (config.debug) console.log('a client connected');
+          socket.on('disconnect', function () {
+             if (config.debug) console.log('client disconnected');
+          });
+       });
+
+});
+```
+access to socket from the controller:
+```js
+module.exports = {
+    ...
+    'index': function(req, res, next) {
+         var socket = req.app.io;
+         ...
+    }
+}
+```
 
 **[Back to Documentation](https://github.com/biggora/trinte/wiki)**

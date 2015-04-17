@@ -1,6 +1,6 @@
 * [Default language](https://github.com/biggora/trinte/wiki/Multilingual-support#default-language)
 * [Dictionaries](https://github.com/biggora/trinte/wiki/Multilingual-support#dictionaries)
-* [Translation](https://github.com/biggora/trinte/wiki/Multilingual-support#translation)
+* [Translation](https://github.com/biggora/trinte/wiki/Multilingual-support#tkey-val)
 * [Translate in Controller](https://github.com/biggora/trinte/wiki/Multilingual-support#translation-in-controller)
 * [Translate in View](https://github.com/biggora/trinte/wiki/Multilingual-support#translation-in-view)
 

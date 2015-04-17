@@ -3,6 +3,7 @@
 * [Translation](https://github.com/biggora/trinte/wiki/Multilingual-support#tkey-val)
 * [Translate in Controller](https://github.com/biggora/trinte/wiki/Multilingual-support#translation-in-controller)
 * [Translate in View](https://github.com/biggora/trinte/wiki/Multilingual-support#translation-in-view)
+* [Switch language](https://github.com/biggora/trinte/wiki/Multilingual-support#switch-language)
 
 #### Default language
 Set your default language in `config/configuration.js`
@@ -50,3 +51,8 @@ module.exports = {
 ```
 
 #### Switch language
+
+```html
+ <a href="/?language=ru">RU</a>
+ <a href="/?language=en">EN</a>
+```

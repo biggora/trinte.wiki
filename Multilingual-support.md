@@ -4,7 +4,7 @@
 * [Translate in View](https://github.com/biggora/trinte/wiki/Multilingual-support#translate-in-view)
 
 #### Default language
-
+Set your default language in `config/configuration.js`
 ```js
 module.exports = {
     debug: false,
@@ -14,7 +14,7 @@ module.exports = {
 ```
 
 #### Dictionaries
-
+Dictionaries located `config/locales/*`, writed in the YAML Format.
 ```
     .
     `-- config
@@ -24,7 +24,7 @@ module.exports = {
             `-- ru.yml
 ```
 
-#### Translate in Controller
+#### Translation in the Controller
 
 ```js
 module.exports = {
@@ -36,7 +36,7 @@ module.exports = {
     }
 }
 ```
-#### Translate in View
+#### Translation in the View
 
 ```html
    <h1><%- t('main.title') %></h1>

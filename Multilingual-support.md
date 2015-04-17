@@ -5,13 +5,12 @@
 
 #### Default language
 
-```
-    .
-    `-- config
-        `-- locales
-            |-- en.yml
-            |-- ...
-            `-- ru.yml
+```js
+module.exports = {
+    debug: false,
+    language: "en",
+    ...
+}
 ```
 
 #### Dictionaries

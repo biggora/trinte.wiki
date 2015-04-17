@@ -1,7 +1,8 @@
 * [Default language](https://github.com/biggora/trinte/wiki/Multilingual-support#default-language)
 * [Dictionaries](https://github.com/biggora/trinte/wiki/Multilingual-support#dictionaries)
-* [Translate in Controller](https://github.com/biggora/trinte/wiki/Multilingual-support#translate-in-controller)
-* [Translate in View](https://github.com/biggora/trinte/wiki/Multilingual-support#translate-in-view)
+* [Translation](https://github.com/biggora/trinte/wiki/Multilingual-support#translation)
+* [Translate in Controller](https://github.com/biggora/trinte/wiki/Multilingual-support#translation-in-controller)
+* [Translate in View](https://github.com/biggora/trinte/wiki/Multilingual-support#translation-in-view)
 
 #### Default language
 Set your default language in `config/configuration.js`

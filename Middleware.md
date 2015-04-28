@@ -15,7 +15,6 @@ Global middleware setup in project `/config/middleware.js`
 var useragent = require('express-useragent');
 
 module.exports = function(app, express) {
-    app.configure(function() {
         // Cross-site request forgery middleware
         app.use(express.csrf());
         // Exposing user-agent middleware
@@ -23,7 +22,6 @@ module.exports = function(app, express) {
         // Add custom middleware here ...
         // ...
         // ...
-    });
 };
 ```
 

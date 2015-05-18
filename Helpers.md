@@ -48,6 +48,7 @@ module.exports = {
 ...
 };
 ```
+Available Views Helper Methods [here](https://github.com/biggora/trinte/wiki/Available-Views-Helper-Methods)
 
 ### Models Helper
 

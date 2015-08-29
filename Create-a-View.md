@@ -40,7 +40,7 @@ Generated files with namespace, path like that:
     .
     |
     `-- app
-        `-- controllers
+        `-- views
             `-- admin
                 `-- posts
                     |-- edit.ejs

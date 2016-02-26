@@ -1,7 +1,7 @@
 **[Back to Home](https://github.com/biggora/trinte/wiki)**
 
 ### To Configure Session
-
+TrinteJS session setup in:
 ```
 |-- config
     |-- ...

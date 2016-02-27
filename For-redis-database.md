@@ -10,6 +10,7 @@
 ### Steps
 - Add dependency to `redis` database driver module in app `package.json`, and install it.
 - Rewrite database configuration file 
+
 To configure trinte app for Redis database use adapter name `redis`.
 
 ### Database Configuration file

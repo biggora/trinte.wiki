@@ -7,6 +7,7 @@
 * [For SQLite database](https://github.com/biggora/trinte/wiki/For-SQLite-database)
 * [For PostgeSQL database](https://github.com/biggora/trinte/wiki/For-PostgeSQL-database)
 
+### Steps
 - Add dependency to `mongodb` database driver module in app `package.json`, and install it.
 - Rewrite database configuration file 
 

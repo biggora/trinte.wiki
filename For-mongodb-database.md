@@ -8,7 +8,12 @@
 * [For PostgeSQL database](https://github.com/biggora/trinte/wiki/For-PostgeSQL-database)
 
 To configure trinte app for MongoDB database use adapter name `mongodb`.
-
+### Database Configuration file
+```
+|-- config
+    |-- ...
+    `-- database.js
+```
 ### Example
 ```js
 module.exports.production = {

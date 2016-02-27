@@ -2,22 +2,30 @@
 
 ### Database configuration
 * [For MongoDB database](https://github.com/biggora/trinte/wiki/For-MongoDB-database)
-* [For MySQL database](https://github.com/biggora/trinte/wiki/For-MySQL-database)
+* [For MySQL / MariaDB database](https://github.com/biggora/trinte/wiki/For-MySQL-database)
 * [For Redis database](https://github.com/biggora/trinte/wiki/For-Redis-database)
 * [For SQLite database](https://github.com/biggora/trinte/wiki/For-SQLite-database)
 * [For PostgeSQL database](https://github.com/biggora/trinte/wiki/For-PostgeSQL-database)
 
+To configure trinte app for MongoDB database use adapter name `mongodb`.
+
 ### Example
 ```js
-module.exports = {
-    db: {
-        driver     : "mongodb",
-        host       : "localhost",
-        port       : "27017",
-        username   : "",
-        password   : "",
-        database   : "trinte-dev"
-    } ...
+module.exports.production = {
+    driver     : 'mongodb',
+    host       : 'localhost',
+    port       : '27017',
+    username   : 'test',
+    password   : 'test',
+    database   : 'trinte-dev'
+};
+module.exports.development = {
+...
+};
+module.exports.test = {
+...
+};
 ```
+Full database params list [here](https://github.com/biggora/caminte/wiki/Connecting-to-DB#connecting)
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

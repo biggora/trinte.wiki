@@ -12,6 +12,7 @@
   * [Passport](https://github.com/biggora/trinte/wiki/Passport)
 
 ### Session
-  * [Connect Caminte](https://github.com/biggora/trinte/wiki/Connect-Caminte)
+
+  * [To Configure Session Store](https://github.com/biggora/trinte/wiki/Connect-Caminte)
 
 **[Back to Home](https://github.com/biggora/trinte/wiki)**

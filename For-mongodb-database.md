@@ -7,13 +7,18 @@
 * [For SQLite database](https://github.com/biggora/trinte/wiki/For-SQLite-database)
 * [For PostgeSQL database](https://github.com/biggora/trinte/wiki/For-PostgeSQL-database)
 
+- Add dependency to `mongodb` database driver module in app `package.json`, and install it.
+- Rewrite database configuration file 
+
 To configure trinte app for MongoDB database use adapter name `mongodb`.
+
 ### Database Configuration file
 ```
 |-- config
     |-- ...
     `-- database.js
 ```
+
 ### Example
 ```js
 module.exports.production = {

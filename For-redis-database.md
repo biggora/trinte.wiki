@@ -9,6 +9,12 @@
 
 To configure trinte app for Redis database use adapter name `redis`.
 
+### Database Configuration file
+```
+|-- config
+    |-- ...
+    `-- database.js
+```
 ### Example
 ```js
 module.exports.production = {

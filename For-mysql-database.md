@@ -8,7 +8,12 @@
 * [For PostgeSQL database](https://github.com/biggora/trinte/wiki/For-PostgeSQL-database)
 
 To configure trinte app for MySQL / MariaDB database use adapter name `mysql`.
-
+### Database Configuration file
+```
+|-- config
+    |-- ...
+    `-- database.js
+```
 ### Example
 ```js
 module.exports.production = {
